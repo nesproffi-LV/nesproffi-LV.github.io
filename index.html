@@ -11,7 +11,7 @@
 <meta name="description" content="">
 <meta name="author" content="">
 <link rel="canonical" href="https://nesproffi-LV.github.io/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.955df2a3c2ce207a61054f1f6fdb43f24fad697901616ada256937d577adca53.css" integrity="sha256-lV3yo8LOIHphBU8fb9tD8k&#43;taXkBYWraJWk31XetylM=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.bf5d0dadef6f9e804ec7025f8db75ccc4ff1e37658e64763baf870132a45748d.css" integrity="sha256-v10Nre9vnoBOxwJfjbdczE/x43ZY5kdjuvhwEypFdI0=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://nesproffi-LV.github.io/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="https://nesproffi-LV.github.io/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://nesproffi-LV.github.io/favicon-32x32.png">
@@ -239,7 +239,9 @@ document.addEventListener('DOMContentLoaded',function(){
   </filter>
 </svg>
 <nav class="nav" id="mainNav">
- <a href="/" class="nav__logo">Ligne Vive</a>
+ <a href="/" class="nav__logo" aria-label="Ligne Vive">
+   <span class="nav__logo-text">Ligne Vive</span>
+ </a>
  <div class="nav__links">
    <a href="/blog/">Блог</a>
    <a href="/courses/">Курсы</a>
@@ -327,7 +329,7 @@ document.addEventListener('DOMContentLoaded',function(){
 <main class="main"> 
 <div class="post-content md-content"><div class="hero-video-wrapper" id="heroVideoWrapper">
   
-  <video class="hero-video hero-video--cover" id="heroVideo" autoplay muted loop playsinline preload="auto" poster="/images/hero-poster.jpg">
+  <video class="hero-video hero-video--cover" id="heroVideo" autoplay muted loop playsinline preload="auto">
     <source media="(max-width: 768px)" src="/videos/hero-cover-mobile.mp4" type="video/mp4">
     <source src="/videos/hero-cover.mp4" type="video/mp4">
   </video>
@@ -339,6 +341,10 @@ document.addEventListener('DOMContentLoaded',function(){
   <div class="hero-mantra">
     <div class="scrolling-mantra__track"><span>dessiner</span><span class="dot">·</span><span>respirer</span><span class="dot">·</span><span>créer</span><span class="dot">·</span><span>ligne vive</span><span class="dot">·</span><span>dessiner</span><span class="dot">·</span><span>respirer</span><span class="dot">·</span><span>créer</span><span class="dot">·</span><span>ligne vive</span><span class="dot">·</span></div>
   </div>
+
+  <a href="/" class="hero-logo" aria-label="Ligne Vive">
+    <img src="/images/logo.svg" alt="" class="hero-logo__img">
+  </a>
 
   <a class="hero-scroll-hint" href="#about-intro" aria-label="Листайте вниз">
     <span>Листайте</span>
@@ -371,6 +377,27 @@ document.addEventListener('DOMContentLoaded',function(){
       btn.setAttribute('aria-pressed', String(on));
       btn.setAttribute('aria-label', on ? 'Выключить звук' : 'Включить звук');
     });
+  })();
+
+  
+  (function () {
+    function placeHeroLogo() {
+      if (window.innerWidth <= 768) return;
+      var hero = document.getElementById('heroVideoWrapper');
+      var text = document.querySelector('.nav__logo');
+      var logo = document.querySelector('.hero-logo');
+      if (!hero || !text || !logo) return;
+      var hr = hero.getBoundingClientRect();
+      var tr = text.getBoundingClientRect();
+      logo.style.left = (tr.left - hr.left) + 'px';
+      logo.style.top = (tr.bottom + 14 - hr.top) + 'px';
+    }
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', placeHeroLogo);
+    } else {
+      placeHeroLogo();
+    }
+    window.addEventListener('resize', placeHeroLogo);
   })();
 </script>
 
@@ -510,6 +537,7 @@ document.addEventListener('DOMContentLoaded',function(){
 
 </div>
 <div class="paper-divider"></div>
+<div class="logo-divider" aria-hidden="true"><img src="/images/logo.svg" alt=""></div>
 <div id="showcase" class="anchor-zone">
 <section class="showcase-section" id="showcase-courses">
 
@@ -684,21 +712,21 @@ document.addEventListener('DOMContentLoaded',function(){
 <section class="atmosphere-section" id="atmosphere-section">
 
   <div class="atmosphere-bg-layer" aria-hidden="true">
-    <div class="atmosphere-bg is-active" style="background-image:url('/images/atmosphere/1.webp')"></div>
-    <div class="atmosphere-bg" style="background-image:url('/images/atmosphere/2.webp')"></div>
-    <div class="atmosphere-bg" style="background-image:url('/images/atmosphere/3.webp')"></div>
-    <div class="atmosphere-bg" style="background-image:url('/images/atmosphere/4.webp')"></div>
-    <div class="atmosphere-bg" style="background-image:url('/images/atmosphere/5.webp')"></div>
-    <div class="atmosphere-bg" style="background-image:url('/images/atmosphere/6.webp')"></div>
-    <div class="atmosphere-bg" style="background-image:url('/images/atmosphere/7.webp')"></div>
-    <div class="atmosphere-bg" style="background-image:url('/images/atmosphere/8.webp')"></div>
-    <div class="atmosphere-bg" style="background-image:url('/images/atmosphere/9.webp')"></div>
-    <div class="atmosphere-bg" style="background-image:url('/images/atmosphere/10.webp')"></div>
-    <div class="atmosphere-bg" style="background-image:url('/images/atmosphere/11.webp')"></div>
-    <div class="atmosphere-bg" style="background-image:url('/images/atmosphere/12.webp')"></div>
-    <div class="atmosphere-bg" style="background-image:url('/images/atmosphere/13.webp')"></div>
-    <div class="atmosphere-bg" style="background-image:url('/images/atmosphere/14.webp')"></div>
-    <div class="atmosphere-bg" style="background-image:url('/images/atmosphere/15.webp')"></div>
+    <div class="atmosphere-bg is-active" data-bg="/images/atmosphere/1.webp"></div>
+    <div class="atmosphere-bg" data-bg="/images/atmosphere/2.webp"></div>
+    <div class="atmosphere-bg" data-bg="/images/atmosphere/3.webp"></div>
+    <div class="atmosphere-bg" data-bg="/images/atmosphere/4.webp"></div>
+    <div class="atmosphere-bg" data-bg="/images/atmosphere/5.webp"></div>
+    <div class="atmosphere-bg" data-bg="/images/atmosphere/6.webp"></div>
+    <div class="atmosphere-bg" data-bg="/images/atmosphere/7.webp"></div>
+    <div class="atmosphere-bg" data-bg="/images/atmosphere/8.webp"></div>
+    <div class="atmosphere-bg" data-bg="/images/atmosphere/9.webp"></div>
+    <div class="atmosphere-bg" data-bg="/images/atmosphere/10.webp"></div>
+    <div class="atmosphere-bg" data-bg="/images/atmosphere/11.webp"></div>
+    <div class="atmosphere-bg" data-bg="/images/atmosphere/12.webp"></div>
+    <div class="atmosphere-bg" data-bg="/images/atmosphere/13.webp"></div>
+    <div class="atmosphere-bg" data-bg="/images/atmosphere/14.webp"></div>
+    <div class="atmosphere-bg" data-bg="/images/atmosphere/15.webp"></div>
   </div>
 
   <div class="atmosphere-glass" aria-hidden="true"></div>
@@ -796,11 +824,27 @@ document.addEventListener('DOMContentLoaded',function(){
   var activeIdx = 0;
   var currentBg = -1;
 
+  
+  
+  function ensureBg(i) {
+    var el = bgDivs[i];
+    if (!el || el.getAttribute('data-loaded')) return;
+    var src = el.getAttribute('data-bg');
+    if (!src) return;
+    el.setAttribute('data-loaded', '1');
+    var img = new Image();
+    img.onload = function(){ el.style.backgroundImage = "url('" + src + "')"; };
+    img.src = src;
+  }
+
   function setActive(idx) {
     idx = Math.max(0, Math.min(cards.length - 1, idx));
     activeIdx = idx;
     cards.forEach(function(c, i){ c.classList.toggle('is-active', i === idx); });
     bgDivs.forEach(function(bg, i){ bg.classList.toggle('is-active', i === idx); });
+    ensureBg(idx);
+    ensureBg(idx - 1);
+    ensureBg(idx + 1);
     currentBg = idx;
   }
 

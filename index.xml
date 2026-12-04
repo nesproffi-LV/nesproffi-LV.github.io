@@ -2,17 +2,52 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Ligne Vive — творческая студия скетчинга и живописи в Москве on Ligne Vive — творческая мастерская</title>
-    <link>https://nesproffi-LV.github.io/</link>
+    <link>https://lignevive.art/</link>
     <description>Recent content in Ligne Vive — творческая студия скетчинга и живописи в Москве on Ligne Vive — творческая мастерская</description>
     <generator>Hugo</generator>
     <language>ru</language>
     <lastBuildDate>Sat, 15 Aug 2026 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://nesproffi-LV.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://lignevive.art/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Интенсив: люди и животные</title>
+      <link>https://lignevive.art/courses/intensive/</link>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>https://lignevive.art/courses/intensive/</guid>
+      <description>Два отдельных занятия по 3 часа: люди и животные. Быстрый вход в скетч без лишней теории.</description>
+    </item>
+    <item>
+      <title>Линия и цвет: от наброска до картины</title>
+      <link>https://lignevive.art/courses/line-and-color/</link>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>https://lignevive.art/courses/line-and-color/</guid>
+      <description>Три занятия по 2,5 часа: живой набросок, характер и акриловая картина на холсте.</description>
+    </item>
+    <item>
+      <title>Картина акрилом за 3 часа</title>
+      <link>https://lignevive.art/workshops/mk-1/</link>
+      <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
+      <guid>https://lignevive.art/workshops/mk-1/</guid>
+      <description>Один вечер — и готовая картина акрилом на холсте. Новая тема каждую субботу.</description>
+    </item>
+    <item>
+      <title>Динамичный скетч: от пятна до образа</title>
+      <link>https://lignevive.art/courses/dynamic-sketch/</link>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>https://lignevive.art/courses/dynamic-sketch/</guid>
+      <description>4 занятия по 2 часа — конструкция и анатомия; 3 занятия по 2,5 часа — образ и композиция.</description>
+    </item>
+    <item>
+      <title>Арт-свидание</title>
+      <link>https://lignevive.art/workshops/mk-2/</link>
+      <pubDate>Thu, 02 Jan 2025 00:00:00 +0000</pubDate>
+      <guid>https://lignevive.art/workshops/mk-2/</guid>
+      <description>Творческий вечер для двоих: парные картины или одна общая работа.</description>
+    </item>
     <item>
       <title>О студии</title>
-      <link>https://nesproffi-LV.github.io/about/</link>
+      <link>https://lignevive.art/about/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://nesproffi-LV.github.io/about/</guid>
+      <guid>https://lignevive.art/about/</guid>
       <description>&lt;h3 id=&#34;ligne-vive-живая-линия&#34;&gt;Ligne Vive— «Живая линия».&lt;/h3&gt;
 &lt;p&gt;Всё начинается с линии. Первый штрих, самый смелый и чистый, уже несёт в себе энергию будущей работы.&lt;/p&gt;
 &lt;hr&gt;
@@ -21,10 +56,17 @@
 Мой путь начался с классического образования: я окончила педагогический университет (МГОУ им. Крупской, сейчас — Государственный университет просвещения). Там я получила академическую базу, но тело по-настоящему открылось мне позже, через спорт.&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Скетч-открытка</title>
+      <link>https://lignevive.art/workshops/mk-3/</link>
+      <pubDate>Fri, 03 Jan 2025 00:00:00 +0000</pubDate>
+      <guid>https://lignevive.art/workshops/mk-3/</guid>
+      <description>Уютная скетч-открытка за 2 часа: анималистика, портрет, фуд-скетч или архискетч.</description>
+    </item>
+    <item>
       <title>Галерея</title>
-      <link>https://nesproffi-LV.github.io/gallery/</link>
+      <link>https://lignevive.art/gallery/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://nesproffi-LV.github.io/gallery/</guid>
+      <guid>https://lignevive.art/gallery/</guid>
       <description>&lt;p&gt;Пока галерея наполняется. Но вы уже можете заглянуть в мой Telegram-канал — там каждый день новые работы, процессы и вдохновение.&lt;/p&gt;
 &lt;p&gt;🕊 Перейти в канал &lt;a href=&#34;https://t.me/LigneVive&#34;&gt;@LigneVive&lt;/a&gt;&lt;/p&gt;
 &lt;hr&gt;
@@ -37,10 +79,17 @@
 &lt;p&gt;&lt;em&gt;Галерея обновляется. Заглядывайте чаще.&lt;/em&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Акции и сертификаты</title>
-      <link>https://nesproffi-LV.github.io/offers/</link>
+      <title>Расписание занятий</title>
+      <link>https://lignevive.art/schedule/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://nesproffi-LV.github.io/offers/</guid>
+      <guid>https://lignevive.art/schedule/</guid>
+      <description>Расписание мастер-классов, курсов и интенсива Ligne Vive. Сезон стартует 16 января 2027 — Москва и Коломна.</description>
+    </item>
+    <item>
+      <title>Акции и сертификаты</title>
+      <link>https://lignevive.art/offers/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://lignevive.art/offers/</guid>
       <description>&lt;h2 id=&#34;-подарочный-сертификат-ligne-vive&#34;&gt;🎁 Подарочный сертификат Ligne Vive&lt;/h2&gt;
 &lt;p&gt;Подарите момент творчества. Сертификат на любую сумму — для курса, МК или арт-свидания.&lt;/p&gt;
 &lt;h3 id=&#34;как-оформить&#34;&gt;Как оформить:&lt;/h3&gt;
@@ -52,303 +101,64 @@
 &lt;hr&gt;
 &lt;h2 id=&#34;-акция-сертификат--мини-скетчбук&#34;&gt;🎁 Акция: сертификат + мини-скетчбук&lt;/h2&gt;
 &lt;p&gt;Купите сертификат на любой МК или курс — и получите в подарок мини-скетчбук с линером. Для первой ligne vive.&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://t.me/LigneVive&#34;&gt;Написать менеджеру →&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>FAQ</title>
-      <link>https://nesproffi-LV.github.io/faq/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://nesproffi-LV.github.io/faq/</guid>
-      <description>&lt;h2 id=&#34;часто-задаваемые-вопросы&#34;&gt;Часто задаваемые вопросы&lt;/h2&gt;
-&lt;p&gt;Скоро здесь появится полный список ответов на ваши вопросы. А пока — напишите мне в &lt;a href=&#34;https://t.me/art_manager_LV&#34;&gt;Telegram&lt;/a&gt;, я отвечу лично.&lt;/p&gt;</description>
+&lt;p&gt;&lt;a href=&#34;https://t.me/LigneViveStudioBot&#34;&gt;Написать менеджеру →&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Контакты</title>
-      <link>https://nesproffi-LV.github.io/contacts/</link>
+      <link>https://lignevive.art/contacts/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://nesproffi-LV.github.io/contacts/</guid>
+      <guid>https://lignevive.art/contacts/</guid>
       <description>&lt;p&gt;&lt;strong&gt;Ligne Vive&lt;/strong&gt; — творческая мастерская&lt;/p&gt;
-&lt;p&gt;📩 Telegram: &lt;a href=&#34;https://t.me/LigneVive&#34;&gt;@LigneVive&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Для записи на пробный МК: напишите «Пробный» менеджеру в Telegram 🤍&lt;/p&gt;</description>
+&lt;p&gt;📩 Telegram-канал: &lt;a href=&#34;https://t.me/LigneVive&#34;&gt;@LigneVive&lt;/a&gt;
+🤍 Запись и вопросы: &lt;a href=&#34;https://t.me/LigneViveStudioBot&#34;&gt;@LigneViveStudioBot&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Для записи на пробный МК: напишите «Пробный» боту в Telegram 🤍&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Частые вопросы</title>
+      <link>https://lignevive.art/faq/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://lignevive.art/faq/</guid>
+      <description>Ответы на частые вопросы о занятиях Ligne Vive: возраст, опыт, длительность, материалы, оплата и запись.</description>
     </item>
     <item>
       <title>Отзывы</title>
-      <link>https://nesproffi-LV.github.io/reviews/</link>
+      <link>https://lignevive.art/reviews/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://nesproffi-LV.github.io/reviews/</guid>
-      <description>&lt;h2 id=&#34;отзывы-учеников&#34;&gt;Отзывы учеников&lt;/h2&gt;
-&lt;p&gt;Скоро здесь появятся тёплые слова от тех, кто уже рисовал в Ligne Vive. А пока — загляните в &lt;a href=&#34;https://t.me/art_manager_LV&#34;&gt;Telegram-канал&lt;/a&gt;, там живая атмосфера каждый день.&lt;/p&gt;</description>
+      <guid>https://lignevive.art/reviews/</guid>
+      <description>Отзывы о занятиях Ligne Vive. Пилотный сезон — собираем первые реальные истории.</description>
     </item>
     <item>
       <title>Цены</title>
-      <link>https://nesproffi-LV.github.io/prices/</link>
+      <link>https://lignevive.art/prices/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://nesproffi-LV.github.io/prices/</guid>
-      <description>&lt;h2 id=&#34;стоимость-программ&#34;&gt;Стоимость программ&lt;/h2&gt;
-&lt;h3 id=&#34;пробный-мастер-класс-первая-линия&#34;&gt;Пробный мастер-класс «Первая линия»&lt;/h3&gt;
-&lt;hr&gt;
-&lt;p&gt;Первая линия ждёт вас!&lt;/p&gt;
-&lt;p&gt;Попробуйте Ligne Vive на пробном мастер-классе &lt;strong&gt;всего за 899 ₽.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;2, 5 часа — и вы уносите с собой живую работу и желание продолжать.&lt;/p&gt;
-&lt;p&gt;Выбирайте скетч или акрил, а я помогу вам сделать первый шаг.&lt;/p&gt;
-&lt;p&gt;Это не урок — это творческая встреча, где нет оценок, есть только вы и линия.&lt;/p&gt;
-&lt;p&gt;А пока — напишите мне, и я подберу формат под ваш запрос.&lt;/p&gt;</description>
+      <guid>https://lignevive.art/prices/</guid>
+      <description>Стоимость мастер-классов, курсов и интенсива Ligne Vive. Абонементы и оплата частями.</description>
     </item>
     <item>
       <title>Тюбик, который выпустил живопись на улицу: чем на самом деле пишут мастера</title>
-      <link>https://nesproffi-LV.github.io/blog/tubik-zhivopis-ulica/</link>
+      <link>https://lignevive.art/blog/tubik-zhivopis-ulica/</link>
       <pubDate>Sat, 15 Aug 2026 00:00:00 +0000</pubDate>
-      <guid>https://nesproffi-LV.github.io/blog/tubik-zhivopis-ulica/</guid>
+      <guid>https://lignevive.art/blog/tubik-zhivopis-ulica/</guid>
       <description>&lt;p&gt;Дорогие материалы не пишут картину. Картину пишет понимание — &lt;em&gt;зачем&lt;/em&gt; мастер берёт именно этот инструмент. Стоит объяснить это ученикам, и недорогой набор начинает работать как профессиональный. Вот главные «тайны», которые стоит рассказать.&lt;/p&gt;
 &lt;h2 id=&#34;щетина-против-синтетики-не-хужелучше-а-для-чего&#34;&gt;Щетина против синтетики: не «хуже/лучше», а «для чего»&lt;/h2&gt;
 &lt;p&gt;Главная кисть масляного живописца — &lt;strong&gt;свиная щетина&lt;/strong&gt;. Она упругая, жёсткая, «ставит» пастозный мазок и не боится давления. Синтетика мягче и глаже — для тонкого, ровного, лессировочного письма. Колонок или соболь — для деталей и мелких линий. Урок: сменили фактуру кисти — сменили язык мазка.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Почему человеческий мазок нельзя скопировать: нейросети и след руки</title>
-      <link>https://nesproffi-LV.github.io/blog/chelovecheskij-mazol/</link>
+      <link>https://lignevive.art/blog/chelovecheskij-mazol/</link>
       <pubDate>Sat, 08 Aug 2026 00:00:00 +0000</pubDate>
-      <guid>https://nesproffi-LV.github.io/blog/chelovecheskij-mazol/</guid>
+      <guid>https://lignevive.art/blog/chelovecheskij-mazol/</guid>
       <description>&lt;p&gt;Нейросеть может всё: нарисовать в стиле Моне, сгенерировать «импрессионизм» за секунду. Но есть одна вещь, которую машина не может скопировать в принципе, — &lt;strong&gt;след руки, который зависит от тела.&lt;/strong&gt; И это не философия, а физика.&lt;/p&gt;
 &lt;h3 id=&#34;что-машина-копирует-а-что-нет&#34;&gt;Что машина копирует, а что нет&lt;/h3&gt;
 &lt;p&gt;Алгоритм воспроизводит &lt;strong&gt;результат&lt;/strong&gt;: пятна, цвет, композицию. А художник работает с &lt;strong&gt;процессом&lt;/strong&gt;: как он стоял, как дышал, как давила кисть, в какую долю секунды рука дрогнула. Мазок — это запись движения: в нём зашиты вес руки, усталость, настроение, случай.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Живая линия августа: куда заглянуть в Москве и Коломне</title>
-      <link>https://nesproffi-LV.github.io/blog/zhivaya-liniya-avgusta/</link>
+      <link>https://lignevive.art/blog/zhivaya-liniya-avgusta/</link>
       <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
-      <guid>https://nesproffi-LV.github.io/blog/zhivaya-liniya-avgusta/</guid>
+      <guid>https://lignevive.art/blog/zhivaya-liniya-avgusta/</guid>
       <description>&lt;p&gt;&lt;strong&gt;Всё начинается с линии.&lt;/strong&gt; И это не красивая фраза для шапки сайта — это буквально то, что сейчас висит на стенах.&lt;/p&gt;
 &lt;p&gt;В Коломне, в картинной галерее &lt;a href=&#34;https://domozerova.ru&#34;&gt;«Дом Озерова»&lt;/a&gt;, идёт выставка &lt;strong&gt;«Живая линия Людмилы Томашевской»&lt;/strong&gt; — линия, которая не контур, а дыхание: не обводит форму, а оставляет ей свободу таять и договариваться со зрителем. Рядом — тёплый &lt;strong&gt;«Мир наивного искусства»&lt;/strong&gt; (до 13 сентября). Наив — это линия без страха: рука пишет, не сверяясь с правилами. И постоянная экспозиция &lt;strong&gt;музея-зала Михаила Абакумова&lt;/strong&gt; — густое, сочное масло, широкий мазок, небо на полхолста.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Динамичный скетч: от пятна до образа — курс 7 занятий | Ligne Vive</title>
-      <link>https://nesproffi-LV.github.io/courses/dynamic-sketch/</link>
-      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>https://nesproffi-LV.github.io/courses/dynamic-sketch/</guid>
-      <description>&lt;p&gt;Авторский курс из 7 занятий для тех, кто хочет рисовать людей и животных живо, точно и с характером — без лишней теории и долгих месяцев учёбы.&lt;/p&gt;
-&lt;p&gt;Построен на синтезе методик Лумиса, Вилппу, Николаидеса и современных подходов к пластической анатомии. Никакой скучной академки — только конструктор, жест, энергия и свобода стилизации.&lt;/p&gt;
-&lt;h2 class=&#34;lv-gallery__title&#34;&gt;Процесс и результат&lt;/h2&gt;&lt;div class=&#34;lv-gallery lv-gallery--6&#34;&gt;&lt;figure class=&#34;lv-gallery__item lv-gallery__item--0&#34;&gt;
-      &lt;a href=&#34;https://nesproffi-LV.github.io/images/gallery/dynamic-sketch/sketch-1.webp&#34; class=&#34;lv-gallery__link&#34; data-lightbox&gt;
-        &lt;img src=&#34;https://nesproffi-LV.github.io/images/gallery/dynamic-sketch/sketch-1.webp&#34; alt=&#34;Динамичный скетч — работы студии&#34; loading=&#34;lazy&#34;&gt;
-      &lt;/a&gt;
-    &lt;/figure&gt;&lt;figure class=&#34;lv-gallery__item lv-gallery__item--1&#34;&gt;
-      &lt;a href=&#34;https://nesproffi-LV.github.io/images/gallery/dynamic-sketch/sketch-2.webp&#34; class=&#34;lv-gallery__link&#34; data-lightbox&gt;
-        &lt;img src=&#34;https://nesproffi-LV.github.io/images/gallery/dynamic-sketch/sketch-2.webp&#34; alt=&#34;Динамичный скетч — работы студии&#34; loading=&#34;lazy&#34;&gt;
-      &lt;/a&gt;
-    &lt;/figure&gt;&lt;figure class=&#34;lv-gallery__item lv-gallery__item--2&#34;&gt;
-      &lt;a href=&#34;https://nesproffi-LV.github.io/images/gallery/dynamic-sketch/sketch-3.webp&#34; class=&#34;lv-gallery__link&#34; data-lightbox&gt;
-        &lt;img src=&#34;https://nesproffi-LV.github.io/images/gallery/dynamic-sketch/sketch-3.webp&#34; alt=&#34;Динамичный скетч — работы студии&#34; loading=&#34;lazy&#34;&gt;
-      &lt;/a&gt;
-    &lt;/figure&gt;&lt;figure class=&#34;lv-gallery__item lv-gallery__item--3&#34;&gt;
-      &lt;a href=&#34;https://nesproffi-LV.github.io/images/gallery/dynamic-sketch/sketch-4.webp&#34; class=&#34;lv-gallery__link&#34; data-lightbox&gt;
-        &lt;img src=&#34;https://nesproffi-LV.github.io/images/gallery/dynamic-sketch/sketch-4.webp&#34; alt=&#34;Динамичный скетч — работы студии&#34; loading=&#34;lazy&#34;&gt;
-      &lt;/a&gt;
-    &lt;/figure&gt;&lt;figure class=&#34;lv-gallery__item lv-gallery__item--4&#34;&gt;
-      &lt;a href=&#34;https://nesproffi-LV.github.io/images/gallery/dynamic-sketch/sketch-5.webp&#34; class=&#34;lv-gallery__link&#34; data-lightbox&gt;
-        &lt;img src=&#34;https://nesproffi-LV.github.io/images/gallery/dynamic-sketch/sketch-5.webp&#34; alt=&#34;Динамичный скетч — работы студии&#34; loading=&#34;lazy&#34;&gt;
-      &lt;/a&gt;
-    &lt;/figure&gt;&lt;figure class=&#34;lv-gallery__item lv-gallery__item--5&#34;&gt;
-      &lt;a href=&#34;https://nesproffi-LV.github.io/images/gallery/dynamic-sketch/sketch-6.webp&#34; class=&#34;lv-gallery__link&#34; data-lightbox&gt;
-        &lt;img src=&#34;https://nesproffi-LV.github.io/images/gallery/dynamic-sketch/sketch-6.webp&#34; alt=&#34;Динамичный скетч — работы студии&#34; loading=&#34;lazy&#34;&gt;
-      &lt;/a&gt;
-    &lt;/figure&gt;&lt;/div&gt;
-&lt;script&gt;
-(function() {
-  
-  if (window.__lvLightboxInit) return;
-  window.__lvLightboxInit = true;
-
-  var overlay = document.createElement(&#39;div&#39;);
-  overlay.className = &#39;lv-lightbox&#39;;
-  overlay.innerHTML = &#39;&lt;button class=&#34;lv-lightbox__close&#34; aria-label=&#34;Закрыть&#34;&gt;&amp;times;&lt;/button&gt;&lt;img class=&#34;lv-lightbox__img&#34; alt=&#34;&#34;&gt;&#39;;
-  document.body.appendChild(overlay);
-  var img = overlay.querySelector(&#39;.lv-lightbox__img&#39;);
-  var close = overlay.querySelector(&#39;.lv-lightbox__close&#39;);
-
-  function openLv(src) {
-    img.src = src;
-    overlay.classList.add(&#39;lv-lightbox--open&#39;);
-    document.body.style.overflow = &#39;hidden&#39;;
-  }
-  function closeLv() {
-    overlay.classList.remove(&#39;lv-lightbox--open&#39;);
-    document.body.style.overflow = &#39;&#39;;
-    img.src = &#39;&#39;;
-  }
-
-  
-  document.addEventListener(&#39;click&#39;, function(e) {
-    var link = e.target.closest ? e.target.closest(&#39;.lv-gallery__link&#39;) : null;
-    if (link) {
-      e.preventDefault();
-      openLv(link.getAttribute(&#39;href&#39;));
-      return;
-    }
-    if (e.target === overlay || e.target === close) {
-      closeLv();
-    }
-  });
-  document.addEventListener(&#39;keydown&#39;, function(e) {
-    if (e.key === &#39;Escape&#39;) closeLv();
-  });
-})();
-&lt;/script&gt;
-
-&lt;hr&gt;
-&lt;h2 id=&#34;программа-7-занятий&#34;&gt;Программа (7 занятий)&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;1. Линия и жест: от пятна к движению&lt;/strong&gt;
-Три кита скетча — линия, пятно, силуэт. Учимся видеть главное и передавать динамику через линию действия.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Интенсив: люди и животные — курс 2 занятия | Ligne Vive</title>
-      <link>https://nesproffi-LV.github.io/courses/intensive/</link>
-      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>https://nesproffi-LV.github.io/courses/intensive/</guid>
-      <description>&lt;p&gt;&lt;strong&gt;Два занятия, чтобы быстро войти в мир скетча.&lt;/strong&gt; Минимум теории — максимум практики.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3 id=&#34;что-будет-на-интенсиве&#34;&gt;Что будет на интенсиве&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Занятие 1 — Человек&lt;/strong&gt;
-Жест, пропорции, конструктор. Вы научитесь ловить движение и строить фигуру без страха ошибиться.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Занятие 2 — Животные&lt;/strong&gt;
-Анималистика, эмоции, фигура в пространстве. Как передать характер собаки или грацию кошки несколькими линиями?&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Финал&lt;/strong&gt;
-Живой скетч в смешанной технике: акварель, соусы или пастель — на ваш выбор. Готовую работу можно повесить на стену или подарить.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Линия и цвет: от наброска до картины — курс | Ligne Vive</title>
-      <link>https://nesproffi-LV.github.io/courses/line-and-color/</link>
-      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>https://nesproffi-LV.github.io/courses/line-and-color/</guid>
-      <description>&lt;p&gt;Три занятия, где скетч перетекает в живопись, а линия обретает цвет. От быстрого наброска до акриловой картины на холсте — один шаг.&lt;/p&gt;
-&lt;figure class=&#34;lv-hero-img&#34;&gt;
-  &lt;img src=&#34;https://nesproffi-LV.github.io/images/gallery/line-color/color-wide.webp&#34; alt=&#34;Линия и цвет — атмосфера занятия&#34; loading=&#34;lazy&#34;&gt;
-&lt;/figure&gt;
-&lt;hr&gt;
-&lt;h2 id=&#34;почему-стоит-пойти-именно-сюда&#34;&gt;Почему стоит пойти именно сюда?&lt;/h2&gt;
-&lt;p&gt;Потому что здесь не учат «правильно», здесь учат чувствовать.&lt;/p&gt;
-&lt;p&gt;Уютно, легко и по-настоящему вдохновляюще — ты погрузишься в новые ощущения, знания и опыт, которые останутся с тобой надолго.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h2 id=&#34;что-тебя-ждёт&#34;&gt;Что тебя ждёт?&lt;/h2&gt;
-&lt;p&gt;&lt;strong class=&#34;lv-lesson&#34;&gt;Занятие 1. Живая линия&lt;/strong&gt;
-Разберём, как устроены люди и животные: базовое строение, эмоциональная мимика, динамика поз. Научишься ловко, технично передавать на листе несколькими линиями жест и форму объекта, видеть и передавать движения.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Скетч-открытка — мастер-класс | Ligne Vive Москва</title>
-      <link>https://nesproffi-LV.github.io/workshops/mk-3/</link>
-      <pubDate>Fri, 03 Jan 2025 00:00:00 +0000</pubDate>
-      <guid>https://nesproffi-LV.github.io/workshops/mk-3/</guid>
-      <description>&lt;p&gt;Три-четыре часа уютного рисования — для тех, кто никогда не брал в руки маркер, и для тех, кто уже рисует, но хочет освоить быстрый, живой скетч.&lt;/p&gt;
-&lt;p&gt;Я приготовила четыре темы — выбирайте ту, что ближе:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Анималистика&lt;/strong&gt; — портрет кошки, собаки или птицы&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Портрет&lt;/strong&gt; — лицо с характером и настроением&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Фуд-скетч&lt;/strong&gt; — круассан, кофе, десерт, который хочется зарисовать&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Архискетч&lt;/strong&gt; — улочка, кафе, окно с цветами&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr&gt;
-&lt;h2 id=&#34;что-будет-на-мастер-классе&#34;&gt;Что будет на мастер-классе&lt;/h2&gt;
-&lt;p&gt;Я покажу, как превратить сложную форму в понятные линии — шаг за шагом, без страха и спешки.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Арт-свидание — творческий мастер-класс для двоих | Ligne Vive</title>
-      <link>https://nesproffi-LV.github.io/workshops/mk-2/</link>
-      <pubDate>Thu, 02 Jan 2025 00:00:00 +0000</pubDate>
-      <guid>https://nesproffi-LV.github.io/workshops/mk-2/</guid>
-      <description>&lt;p&gt;Творческий вечер для двоих.&lt;/p&gt;
-&lt;p&gt;Вы и ваш близкий человек (или друг) пишете &lt;strong&gt;парные картины&lt;/strong&gt; или одну общую работу. Никакого опыта не нужно — только желание провести время вместе и создать что-то прекрасное.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h2 id=&#34;как-это-работает&#34;&gt;Как это работает&lt;/h2&gt;
-&lt;p&gt;Я буду рядом и помогу на каждом шагу:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Подберу тему и сюжет под ваше настроение&lt;/li&gt;
-&lt;li&gt;Покажу базовые приёмы работы с акрилом&lt;/li&gt;
-&lt;li&gt;Помогу с композицией и цветом&lt;/li&gt;
-&lt;li&gt;Поддержу, если что-то пойдёт не так (а оно не пойдёт)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Вы работаете каждый над своей картиной или вместе над одной — как захотите. Это не соревнование, а совместное творчество.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Картина акрилом за 3 часа — мастер-класс | Ligne Vive Москва</title>
-      <link>https://nesproffi-LV.github.io/workshops/mk-1/</link>
-      <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
-      <guid>https://nesproffi-LV.github.io/workshops/mk-1/</guid>
-      <description>&lt;p&gt;Каждую неделю — новая тема. Новая картина. Новое путешествие.&lt;/p&gt;
-&lt;p&gt;Мы пишем в стиле экспрессивного импрессионизма: смело, свободно, с живым мазком и вибрацией цвета. Вы не копируете референс — вы передаёте настроение, свет и дыхание места.&lt;/p&gt;
-&lt;p&gt;Это не просто урок. Это trois heures, которые вы дарите себе. Мы не копируем — мы &lt;strong&gt;проживаем&lt;/strong&gt; картину от первого мазка до финального блика.&lt;/p&gt;
-&lt;h2 class=&#34;lv-gallery__title&#34;&gt;Процесс и результат&lt;/h2&gt;&lt;div class=&#34;lv-gallery lv-gallery--6&#34;&gt;&lt;figure class=&#34;lv-gallery__item lv-gallery__item--0&#34;&gt;
-      &lt;a href=&#34;https://nesproffi-LV.github.io/images/gallery/mk-1/acrylic-1.webp&#34; class=&#34;lv-gallery__link&#34; data-lightbox&gt;
-        &lt;img src=&#34;https://nesproffi-LV.github.io/images/gallery/mk-1/acrylic-1.webp&#34; alt=&#34;Картина за 3 часа — работы студии&#34; loading=&#34;lazy&#34;&gt;
-      &lt;/a&gt;
-    &lt;/figure&gt;&lt;figure class=&#34;lv-gallery__item lv-gallery__item--1&#34;&gt;
-      &lt;a href=&#34;https://nesproffi-LV.github.io/images/gallery/mk-1/acrylic-2.webp&#34; class=&#34;lv-gallery__link&#34; data-lightbox&gt;
-        &lt;img src=&#34;https://nesproffi-LV.github.io/images/gallery/mk-1/acrylic-2.webp&#34; alt=&#34;Картина за 3 часа — работы студии&#34; loading=&#34;lazy&#34;&gt;
-      &lt;/a&gt;
-    &lt;/figure&gt;&lt;figure class=&#34;lv-gallery__item lv-gallery__item--2&#34;&gt;
-      &lt;a href=&#34;https://nesproffi-LV.github.io/images/gallery/mk-1/acrylic-3.webp&#34; class=&#34;lv-gallery__link&#34; data-lightbox&gt;
-        &lt;img src=&#34;https://nesproffi-LV.github.io/images/gallery/mk-1/acrylic-3.webp&#34; alt=&#34;Картина за 3 часа — работы студии&#34; loading=&#34;lazy&#34;&gt;
-      &lt;/a&gt;
-    &lt;/figure&gt;&lt;figure class=&#34;lv-gallery__item lv-gallery__item--3&#34;&gt;
-      &lt;a href=&#34;https://nesproffi-LV.github.io/images/gallery/mk-1/acrylic-4.webp&#34; class=&#34;lv-gallery__link&#34; data-lightbox&gt;
-        &lt;img src=&#34;https://nesproffi-LV.github.io/images/gallery/mk-1/acrylic-4.webp&#34; alt=&#34;Картина за 3 часа — работы студии&#34; loading=&#34;lazy&#34;&gt;
-      &lt;/a&gt;
-    &lt;/figure&gt;&lt;figure class=&#34;lv-gallery__item lv-gallery__item--4&#34;&gt;
-      &lt;a href=&#34;https://nesproffi-LV.github.io/images/gallery/mk-1/acrylic-5.webp&#34; class=&#34;lv-gallery__link&#34; data-lightbox&gt;
-        &lt;img src=&#34;https://nesproffi-LV.github.io/images/gallery/mk-1/acrylic-5.webp&#34; alt=&#34;Картина за 3 часа — работы студии&#34; loading=&#34;lazy&#34;&gt;
-      &lt;/a&gt;
-    &lt;/figure&gt;&lt;figure class=&#34;lv-gallery__item lv-gallery__item--5&#34;&gt;
-      &lt;a href=&#34;https://nesproffi-LV.github.io/images/gallery/mk-1/acrylic-6.webp&#34; class=&#34;lv-gallery__link&#34; data-lightbox&gt;
-        &lt;img src=&#34;https://nesproffi-LV.github.io/images/gallery/mk-1/acrylic-6.webp&#34; alt=&#34;Картина за 3 часа — работы студии&#34; loading=&#34;lazy&#34;&gt;
-      &lt;/a&gt;
-    &lt;/figure&gt;&lt;/div&gt;
-&lt;script&gt;
-(function() {
-  
-  if (window.__lvLightboxInit) return;
-  window.__lvLightboxInit = true;
-
-  var overlay = document.createElement(&#39;div&#39;);
-  overlay.className = &#39;lv-lightbox&#39;;
-  overlay.innerHTML = &#39;&lt;button class=&#34;lv-lightbox__close&#34; aria-label=&#34;Закрыть&#34;&gt;&amp;times;&lt;/button&gt;&lt;img class=&#34;lv-lightbox__img&#34; alt=&#34;&#34;&gt;&#39;;
-  document.body.appendChild(overlay);
-  var img = overlay.querySelector(&#39;.lv-lightbox__img&#39;);
-  var close = overlay.querySelector(&#39;.lv-lightbox__close&#39;);
-
-  function openLv(src) {
-    img.src = src;
-    overlay.classList.add(&#39;lv-lightbox--open&#39;);
-    document.body.style.overflow = &#39;hidden&#39;;
-  }
-  function closeLv() {
-    overlay.classList.remove(&#39;lv-lightbox--open&#39;);
-    document.body.style.overflow = &#39;&#39;;
-    img.src = &#39;&#39;;
-  }
-
-  
-  document.addEventListener(&#39;click&#39;, function(e) {
-    var link = e.target.closest ? e.target.closest(&#39;.lv-gallery__link&#39;) : null;
-    if (link) {
-      e.preventDefault();
-      openLv(link.getAttribute(&#39;href&#39;));
-      return;
-    }
-    if (e.target === overlay || e.target === close) {
-      closeLv();
-    }
-  });
-  document.addEventListener(&#39;keydown&#39;, function(e) {
-    if (e.key === &#39;Escape&#39;) closeLv();
-  });
-})();
-&lt;/script&gt;
-
-&lt;hr&gt;
-&lt;h2 id=&#34;сюжеты-которые-мы-берём&#34;&gt;Сюжеты, которые мы берём&lt;/h2&gt;
-&lt;p&gt;— величественные фьорды, где скалы встречаются с холодным морем;
-— заснеженные вершины Гималаев, пронзающие облака;
-— лавандовые поля Прованса, утопающие в фиолетовом тумане;
-— северное сияние, танцующее над ледяными просторами;
-— бирюзовые лагуны, где тёплый бриз шевелит пальмы.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

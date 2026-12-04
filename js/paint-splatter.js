@@ -1,13 +1,13 @@
 /**
  * SPLATTER — терракотовые брызги при клике
- * Кнопки: #heroCta, .hero-cta, .side-menu__cta, .course-drawer__cta, .quiz-option, .atmosphere-cta
- * НЕ применяется на .showcase-card__btn — только hover
+ * Кнопки: #heroCta, .hero-cta, .side-menu__cta, .course-drawer__cta, .quiz-option, .atmosphere-cta,
+ * .showcase-card__btn--book
  */
 (function() {
   'use strict';
   var COLOR = '#E8783F';
   var GLOW  = '0 0 18px #E8783F, 0 0 40px rgba(232,120,63,0.5)';
-  var SELECTORS = '#heroCta, .hero-cta, .side-menu__cta, .course-drawer__cta, .quiz-option, .atmosphere-cta';
+  var SELECTORS = '#heroCta, .hero-cta, .side-menu__cta, .course-drawer__cta, .quiz-option, .atmosphere-cta, .showcase-card__btn--book';
 
   function drop(fromX, fromY, toX, toY, size, duration) {
     var d = document.createElement('span');

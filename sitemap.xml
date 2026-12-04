@@ -3,67 +3,69 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://nesproffi-LV.github.io/</loc>
+    <loc>https://lignevive.art/</loc>
     <lastmod>2026-08-15T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://nesproffi-LV.github.io/about/</loc>
-  </url><url>
-    <loc>https://nesproffi-LV.github.io/courses/</loc>
+    <loc>https://lignevive.art/courses/intensive/</loc>
     <lastmod>2026-01-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://nesproffi-LV.github.io/gallery/</loc>
-  </url><url>
-    <loc>https://nesproffi-LV.github.io/workshops/</loc>
-    <lastmod>2025-01-03T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nesproffi-LV.github.io/offers/</loc>
-  </url><url>
-    <loc>https://nesproffi-LV.github.io/faq/</loc>
-  </url><url>
-    <loc>https://nesproffi-LV.github.io/contacts/</loc>
-  </url><url>
-    <loc>https://nesproffi-LV.github.io/reviews/</loc>
-  </url><url>
-    <loc>https://nesproffi-LV.github.io/prices/</loc>
-  </url><url>
-    <loc>https://nesproffi-LV.github.io/blog/</loc>
-    <lastmod>2026-08-15T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nesproffi-LV.github.io/blog/tubik-zhivopis-ulica/</loc>
-    <lastmod>2026-08-15T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nesproffi-LV.github.io/blog/chelovecheskij-mazol/</loc>
-    <lastmod>2026-08-08T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nesproffi-LV.github.io/blog/zhivaya-liniya-avgusta/</loc>
-    <lastmod>2026-08-01T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nesproffi-LV.github.io/courses/dynamic-sketch/</loc>
+    <loc>https://lignevive.art/courses/line-and-color/</loc>
     <lastmod>2026-01-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://nesproffi-LV.github.io/courses/intensive/</loc>
-    <lastmod>2026-01-01T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nesproffi-LV.github.io/courses/line-and-color/</loc>
-    <lastmod>2026-01-01T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nesproffi-LV.github.io/workshops/mk-3/</loc>
-    <lastmod>2025-01-03T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nesproffi-LV.github.io/workshops/mk-2/</loc>
-    <lastmod>2025-01-02T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://nesproffi-LV.github.io/workshops/mk-1/</loc>
+    <loc>https://lignevive.art/workshops/mk-1/</loc>
     <lastmod>2025-01-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://nesproffi-LV.github.io/categories/</loc>
+    <loc>https://lignevive.art/courses/dynamic-sketch/</loc>
+    <lastmod>2026-01-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://nesproffi-LV.github.io/tags/</loc>
+    <loc>https://lignevive.art/workshops/mk-2/</loc>
+    <lastmod>2025-01-02T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://nesproffi-LV.github.io/bot/</loc>
+    <loc>https://lignevive.art/about/</loc>
   </url><url>
-    <loc>https://nesproffi-LV.github.io/privacy/</loc>
+    <loc>https://lignevive.art/courses/</loc>
+    <lastmod>2026-01-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://nesproffi-LV.github.io/terms/</loc>
+    <loc>https://lignevive.art/workshops/mk-3/</loc>
+    <lastmod>2025-01-03T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://lignevive.art/gallery/</loc>
+  </url><url>
+    <loc>https://lignevive.art/schedule/</loc>
+  </url><url>
+    <loc>https://lignevive.art/workshops/</loc>
+    <lastmod>2025-01-03T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://lignevive.art/offers/</loc>
+  </url><url>
+    <loc>https://lignevive.art/contacts/</loc>
+  </url><url>
+    <loc>https://lignevive.art/faq/</loc>
+  </url><url>
+    <loc>https://lignevive.art/reviews/</loc>
+  </url><url>
+    <loc>https://lignevive.art/prices/</loc>
+  </url><url>
+    <loc>https://lignevive.art/blog/</loc>
+    <lastmod>2026-08-15T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://lignevive.art/blog/tubik-zhivopis-ulica/</loc>
+    <lastmod>2026-08-15T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://lignevive.art/blog/chelovecheskij-mazol/</loc>
+    <lastmod>2026-08-08T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://lignevive.art/blog/zhivaya-liniya-avgusta/</loc>
+    <lastmod>2026-08-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://lignevive.art/categories/</loc>
+  </url><url>
+    <loc>https://lignevive.art/tags/</loc>
+  </url><url>
+    <loc>https://lignevive.art/bot/</loc>
+  </url><url>
+    <loc>https://lignevive.art/privacy/</loc>
+  </url><url>
+    <loc>https://lignevive.art/terms/</loc>
   </url>
 </urlset>

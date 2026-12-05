@@ -1,7 +1,7 @@
 /**
  * SPLATTER — брызги краски
  * Наведение — лёгкие брызги, нажатие — полный «взрыв».
- * Кнопки: #heroCta, .hero-cta, .side-menu__cta, .course-drawer__cta, .quiz-option,
+ * Кнопки: #heroCta, .hero-cta, .hero-trial, .side-menu__cta, .course-drawer__cta, .quiz-option,
  * .atmosphere-cta, .showcase-card__btn--book, .course-card__book
  */
 (function() {
@@ -9,8 +9,8 @@
 
   var COLORS = ['#E8783F', '#C4683D', '#F08A4B'];
   /* Кнопки, у которых брызги летят просто при наведении */
-  var HOVER_SELECTORS = '.hero-cta, .showcase-card__btn--book, .course-card__book';
-  var SELECTORS = '#heroCta, .hero-cta, .side-menu__cta, .course-drawer__cta, .quiz-option, .atmosphere-cta, .showcase-card__btn--book, .course-card__book';
+  var HOVER_SELECTORS = '.hero-cta, .hero-trial, .showcase-card__btn--book, .course-card__book';
+  var SELECTORS = '#heroCta, .hero-cta, .hero-trial, .side-menu__cta, .course-drawer__cta, .quiz-option, .atmosphere-cta, .showcase-card__btn--book, .course-card__book';
   var HOVER_COOLDOWN = 900;
 
   var reduceMotion = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);

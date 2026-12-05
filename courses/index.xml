@@ -1,1 +1,38 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Курсы по скетчингу и живописи — Ligne Vive | Москва on Ligne Vive — творческая мастерская</title><link>https://lignevive.art/courses/</link><description>Recent content in Курсы по скетчингу и живописи — Ligne Vive | Москва on Ligne Vive — творческая мастерская</description><image><title>Ligne Vive — творческая мастерская</title><url>https://lignevive.art/images/hero-poster.jpg</url><link>https://lignevive.art/images/hero-poster.jpg</link></image><generator>Hugo</generator><language>ru-RU</language><lastBuildDate>Thu, 01 Jan 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://lignevive.art/courses/index.xml" rel="self" type="application/rss+xml"/><item><title>Интенсив: люди и животные</title><link>https://lignevive.art/courses/intensive/</link><pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate><guid>https://lignevive.art/courses/intensive/</guid><description>Две темы в разные воскресенья: люди — 17 января, животные — 24 января. Одна тема за занятие, можно взять одну или обе.</description></item><item><title>Линия и цвет: от наброска до картины</title><link>https://lignevive.art/courses/line-and-color/</link><pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate><guid>https://lignevive.art/courses/line-and-color/</guid><description>Три занятия по 2,5 часа: живой набросок, характер и акриловая картина на холсте.</description></item><item><title>Динамичный скетч: от пятна до образа</title><link>https://lignevive.art/courses/dynamic-sketch/</link><pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate><guid>https://lignevive.art/courses/dynamic-sketch/</guid><description>4 занятия по 2 часа — конструкция и анатомия; 3 занятия по 2,5 часа — образ и композиция.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Курсы по скетчингу и живописи — Ligne Vive | Москва on Ligne Vive — творческая мастерская</title>
+    <link>https://lignevive.art/courses/</link>
+    <description>Recent content in Курсы по скетчингу и живописи — Ligne Vive | Москва on Ligne Vive — творческая мастерская</description>
+    <image>
+      <title>Ligne Vive — творческая мастерская</title>
+      <url>https://lignevive.art/images/hero-poster.jpg</url>
+      <link>https://lignevive.art/images/hero-poster.jpg</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>ru-RU</language>
+    <lastBuildDate>Thu, 01 Jan 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://lignevive.art/courses/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Интенсив: люди и животные</title>
+      <link>https://lignevive.art/courses/intensive/</link>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>https://lignevive.art/courses/intensive/</guid>
+      <description>Две темы в разные воскресенья: сначала «Люди», через неделю — «Животные». Одна тема за занятие, можно взять одну или обе.</description>
+    </item>
+    <item>
+      <title>Линия и цвет: от наброска до картины</title>
+      <link>https://lignevive.art/courses/line-and-color/</link>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>https://lignevive.art/courses/line-and-color/</guid>
+      <description>Три занятия по 2,5 часа: живой набросок, характер и акриловая картина на холсте.</description>
+    </item>
+    <item>
+      <title>Динамичный скетч: от пятна до образа</title>
+      <link>https://lignevive.art/courses/dynamic-sketch/</link>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>https://lignevive.art/courses/dynamic-sketch/</guid>
+      <description>4 занятия по 2 часа — конструкция и анатомия; 3 занятия по 2,5 часа — образ и композиция.</description>
+    </item>
+  </channel>
+</rss>

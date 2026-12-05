@@ -1,34 +1,169 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Ligne Vive — творческая студия скетчинга и живописи в Москве on Ligne Vive — творческая мастерская</title><link>https://lignevive.art/</link><description>Recent content in Ligne Vive — творческая студия скетчинга и живописи в Москве on Ligne Vive — творческая мастерская</description><image><title>Ligne Vive — творческая мастерская</title><url>https://lignevive.art/images/hero-poster.jpg</url><link>https://lignevive.art/images/hero-poster.jpg</link></image><generator>Hugo</generator><language>ru-RU</language><lastBuildDate>Sat, 15 Aug 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://lignevive.art/index.xml" rel="self" type="application/rss+xml"/><item><title>Интенсив: люди и животные</title><link>https://lignevive.art/courses/intensive/</link><pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate><guid>https://lignevive.art/courses/intensive/</guid><description>Две темы в разные воскресенья: люди — 17 января, животные — 24 января. Одна тема за занятие, можно взять одну или обе.</description></item><item><title>Линия и цвет: от наброска до картины</title><link>https://lignevive.art/courses/line-and-color/</link><pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate><guid>https://lignevive.art/courses/line-and-color/</guid><description>Три занятия по 2,5 часа: живой набросок, характер и акриловая картина на холсте.</description></item><item><title>Картина акрилом за 3 часа</title><link>https://lignevive.art/workshops/mk-1/</link><pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate><guid>https://lignevive.art/workshops/mk-1/</guid><description>Один вечер — и готовая картина акрилом на холсте. Новая тема каждую субботу.</description></item><item><title>Динамичный скетч: от пятна до образа</title><link>https://lignevive.art/courses/dynamic-sketch/</link><pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate><guid>https://lignevive.art/courses/dynamic-sketch/</guid><description>4 занятия по 2 часа — конструкция и анатомия; 3 занятия по 2,5 часа — образ и композиция.</description></item><item><title>Арт-свидание</title><link>https://lignevive.art/workshops/mk-2/</link><pubDate>Thu, 02 Jan 2025 00:00:00 +0000</pubDate><guid>https://lignevive.art/workshops/mk-2/</guid><description>Вечер для двоих: рисуете друг друга, бокальчик игристого, фрукты и цветок — всё включено. 4 500 ₽ за двоих.</description></item><item><title>О студии</title><link>https://lignevive.art/about/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lignevive.art/about/</guid><description>&lt;h3 id="ligne-vive-живая-линия"&gt;Ligne Vive— «Живая линия».&lt;/h3&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Ligne Vive — творческая студия скетчинга и живописи в Москве on Ligne Vive — творческая мастерская</title>
+    <link>https://lignevive.art/</link>
+    <description>Recent content in Ligne Vive — творческая студия скетчинга и живописи в Москве on Ligne Vive — творческая мастерская</description>
+    <image>
+      <title>Ligne Vive — творческая мастерская</title>
+      <url>https://lignevive.art/images/hero-poster.jpg</url>
+      <link>https://lignevive.art/images/hero-poster.jpg</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>ru-RU</language>
+    <lastBuildDate>Sat, 15 Aug 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://lignevive.art/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Интенсив: люди и животные</title>
+      <link>https://lignevive.art/courses/intensive/</link>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>https://lignevive.art/courses/intensive/</guid>
+      <description>Две темы в разные воскресенья: сначала «Люди», через неделю — «Животные». Одна тема за занятие, можно взять одну или обе.</description>
+    </item>
+    <item>
+      <title>Линия и цвет: от наброска до картины</title>
+      <link>https://lignevive.art/courses/line-and-color/</link>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>https://lignevive.art/courses/line-and-color/</guid>
+      <description>Три занятия по 2,5 часа: живой набросок, характер и акриловая картина на холсте.</description>
+    </item>
+    <item>
+      <title>Картина акрилом за 3 часа</title>
+      <link>https://lignevive.art/workshops/mk-1/</link>
+      <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
+      <guid>https://lignevive.art/workshops/mk-1/</guid>
+      <description>Один вечер — и готовая картина акрилом на холсте. Новая тема каждую субботу.</description>
+    </item>
+    <item>
+      <title>Динамичный скетч: от пятна до образа</title>
+      <link>https://lignevive.art/courses/dynamic-sketch/</link>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>https://lignevive.art/courses/dynamic-sketch/</guid>
+      <description>4 занятия по 2 часа — конструкция и анатомия; 3 занятия по 2,5 часа — образ и композиция.</description>
+    </item>
+    <item>
+      <title>Арт-свидание</title>
+      <link>https://lignevive.art/workshops/mk-2/</link>
+      <pubDate>Thu, 02 Jan 2025 00:00:00 +0000</pubDate>
+      <guid>https://lignevive.art/workshops/mk-2/</guid>
+      <description>Вечер для двоих: рисуете друг друга, бокальчик игристого, фрукты и цветок — всё включено. 4 500 ₽ за двоих.</description>
+    </item>
+    <item>
+      <title>О студии</title>
+      <link>https://lignevive.art/about/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://lignevive.art/about/</guid>
+      <description>&lt;h3 id=&#34;ligne-vive-живая-линия&#34;&gt;Ligne Vive— «Живая линия».&lt;/h3&gt;
 &lt;p&gt;Всё начинается с линии. Первый штрих, самый смелый и чистый, уже несёт в себе энергию будущей работы.&lt;/p&gt;
 &lt;hr&gt;
-&lt;h3 id="о-мастере-ligne-vive"&gt;О мастере Ligne Vive&lt;/h3&gt;
+&lt;h3 id=&#34;о-мастере-ligne-vive&#34;&gt;О мастере Ligne Vive&lt;/h3&gt;
 &lt;p&gt;Меня зовут Инесса. Я художник, исследователь пластической анатомии. Моя мастерская — это пространство, где встречаются скетч и живопись, а тело учится говорить на языке линий.
-Мой путь начался с классического образования: я окончила педагогический университет (МГОУ им. Крупской, сейчас — Государственный университет просвещения). Там я получила академическую базу, но тело по-настоящему открылось мне позже, через спорт.&lt;/p&gt;</description></item><item><title>Скетч-открытка</title><link>https://lignevive.art/workshops/mk-3/</link><pubDate>Fri, 03 Jan 2025 00:00:00 +0000</pubDate><guid>https://lignevive.art/workshops/mk-3/</guid><description>Уютная скетч-открытка за 2 часа: анималистика, портрет, фуд-скетч или архискетч.</description></item><item><title>Галерея</title><link>https://lignevive.art/gallery/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lignevive.art/gallery/</guid><description>&lt;p&gt;Пока галерея наполняется. Но вы уже можете заглянуть в мой Telegram-канал — там каждый день новые работы, процессы и вдохновение.&lt;/p&gt;
-&lt;p&gt;🕊 Перейти в канал &lt;a href="https://t.me/LigneVive"&gt;@LigneVive&lt;/a&gt;&lt;/p&gt;
+Мой путь начался с классического образования: я окончила педагогический университет (МГОУ им. Крупской, сейчас — Государственный университет просвещения). Там я получила академическую базу, но тело по-настоящему открылось мне позже, через спорт.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Скетч-открытка</title>
+      <link>https://lignevive.art/workshops/mk-3/</link>
+      <pubDate>Fri, 03 Jan 2025 00:00:00 +0000</pubDate>
+      <guid>https://lignevive.art/workshops/mk-3/</guid>
+      <description>Уютная скетч-открытка за 2 часа: анималистика, портрет, фуд-скетч или архискетч.</description>
+    </item>
+    <item>
+      <title>Галерея</title>
+      <link>https://lignevive.art/gallery/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://lignevive.art/gallery/</guid>
+      <description>&lt;p&gt;Пока галерея наполняется. Но вы уже можете заглянуть в мой Telegram-канал — там каждый день новые работы, процессы и вдохновение.&lt;/p&gt;
+&lt;p&gt;🕊 Перейти в канал &lt;a href=&#34;https://t.me/LigneVive&#34;&gt;@LigneVive&lt;/a&gt;&lt;/p&gt;
 &lt;hr&gt;
-&lt;h2 id="мои-работы"&gt;Мои работы&lt;/h2&gt;
+&lt;h2 id=&#34;мои-работы&#34;&gt;Мои работы&lt;/h2&gt;
 &lt;p&gt;&lt;em&gt;Здесь скоро появятся картины и скетчи Инессы.&lt;/em&gt;&lt;/p&gt;
 &lt;hr&gt;
-&lt;h2 id="работы-учеников"&gt;Работы учеников&lt;/h2&gt;
+&lt;h2 id=&#34;работы-учеников&#34;&gt;Работы учеников&lt;/h2&gt;
 &lt;p&gt;&lt;em&gt;Истории людей, которые пришли без опыта и унесли с собой живые работы.&lt;/em&gt;&lt;/p&gt;
 &lt;hr&gt;
-&lt;p&gt;&lt;em&gt;Галерея обновляется. Заглядывайте чаще.&lt;/em&gt;&lt;/p&gt;</description></item><item><title>Расписание занятий</title><link>https://lignevive.art/schedule/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lignevive.art/schedule/</guid><description>Расписание мастер-классов, курсов и интенсива Ligne Vive. Сезон стартует 16 января 2027 — Москва и Коломна.</description></item><item><title>Акции и сертификаты</title><link>https://lignevive.art/offers/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lignevive.art/offers/</guid><description>&lt;h2 id="-подарочный-сертификат-ligne-vive"&gt;🎁 Подарочный сертификат Ligne Vive&lt;/h2&gt;
+&lt;p&gt;&lt;em&gt;Галерея обновляется. Заглядывайте чаще.&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Расписание занятий</title>
+      <link>https://lignevive.art/schedule/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://lignevive.art/schedule/</guid>
+      <description>Расписание мастер-классов, курсов и интенсива Ligne Vive — Москва и Коломна.</description>
+    </item>
+    <item>
+      <title>Акции и сертификаты</title>
+      <link>https://lignevive.art/offers/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://lignevive.art/offers/</guid>
+      <description>&lt;h2 id=&#34;-подарочный-сертификат-ligne-vive&#34;&gt;🎁 Подарочный сертификат Ligne Vive&lt;/h2&gt;
 &lt;p&gt;Подарите момент творчества. Сертификат на любую сумму — для курса, МК или арт-свидания.&lt;/p&gt;
-&lt;h3 id="как-оформить"&gt;Как оформить:&lt;/h3&gt;
+&lt;h3 id=&#34;как-оформить&#34;&gt;Как оформить:&lt;/h3&gt;
 &lt;ol&gt;
 &lt;li&gt;Напишите менеджеру в Telegram&lt;/li&gt;
 &lt;li&gt;Назовите сумму и повод&lt;/li&gt;
 &lt;li&gt;Оплатите — и мы отправим сертификат в крафтовом конверте&lt;/li&gt;
 &lt;/ol&gt;
 &lt;hr&gt;
-&lt;h2 id="-акция-сертификат--мини-скетчбук"&gt;🎁 Акция: сертификат + мини-скетчбук&lt;/h2&gt;
+&lt;h2 id=&#34;-акция-сертификат--мини-скетчбук&#34;&gt;🎁 Акция: сертификат + мини-скетчбук&lt;/h2&gt;
 &lt;p&gt;Купите сертификат на любой МК или курс — и получите в подарок мини-скетчбук с линером. Для первой ligne vive.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://t.me/LigneViveStudioBot"&gt;Написать менеджеру →&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Контакты</title><link>https://lignevive.art/contacts/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lignevive.art/contacts/</guid><description>&lt;p&gt;&lt;strong&gt;Ligne Vive&lt;/strong&gt; — творческая мастерская&lt;/p&gt;
-&lt;p&gt;📩 Telegram-канал: &lt;a href="https://t.me/LigneVive"&gt;@LigneVive&lt;/a&gt;
-🤍 Запись и вопросы: &lt;a href="https://t.me/LigneViveStudioBot"&gt;@LigneViveStudioBot&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Для записи на пробный МК: напишите «Пробный» боту в Telegram 🤍&lt;/p&gt;</description></item><item><title>Частые вопросы</title><link>https://lignevive.art/faq/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lignevive.art/faq/</guid><description>Ответы на частые вопросы о занятиях Ligne Vive: возраст, опыт, длительность, материалы, оплата и запись.</description></item><item><title>Отзывы</title><link>https://lignevive.art/reviews/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lignevive.art/reviews/</guid><description>Отзывы о занятиях Ligne Vive. Пилотный сезон — собираем первые реальные истории.</description></item><item><title>Цены</title><link>https://lignevive.art/prices/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://lignevive.art/prices/</guid><description>Стоимость мастер-классов, курсов и интенсива Ligne Vive. Абонементы и оплата частями.</description></item><item><title>Тюбик, который выпустил живопись на улицу: чем на самом деле пишут мастера</title><link>https://lignevive.art/blog/tubik-zhivopis-ulica/</link><pubDate>Sat, 15 Aug 2026 00:00:00 +0000</pubDate><guid>https://lignevive.art/blog/tubik-zhivopis-ulica/</guid><description>&lt;p&gt;Дорогие материалы не пишут картину. Картину пишет понимание — &lt;em&gt;зачем&lt;/em&gt; мастер берёт именно этот инструмент. Стоит объяснить это ученикам, и недорогой набор начинает работать как профессиональный. Вот главные «тайны», которые стоит рассказать.&lt;/p&gt;
-&lt;h2 id="щетина-против-синтетики-не-хужелучше-а-для-чего"&gt;Щетина против синтетики: не «хуже/лучше», а «для чего»&lt;/h2&gt;
-&lt;p&gt;Главная кисть масляного живописца — &lt;strong&gt;свиная щетина&lt;/strong&gt;. Она упругая, жёсткая, «ставит» пастозный мазок и не боится давления. Синтетика мягче и глаже — для тонкого, ровного, лессировочного письма. Колонок или соболь — для деталей и мелких линий. Урок: сменили фактуру кисти — сменили язык мазка.&lt;/p&gt;</description></item><item><title>Почему человеческий мазок нельзя скопировать: нейросети и след руки</title><link>https://lignevive.art/blog/chelovecheskij-mazol/</link><pubDate>Sat, 08 Aug 2026 00:00:00 +0000</pubDate><guid>https://lignevive.art/blog/chelovecheskij-mazol/</guid><description>&lt;p&gt;Нейросеть может всё: нарисовать в стиле Моне, сгенерировать «импрессионизм» за секунду. Но есть одна вещь, которую машина не может скопировать в принципе, — &lt;strong&gt;след руки, который зависит от тела.&lt;/strong&gt; И это не философия, а физика.&lt;/p&gt;
-&lt;h3 id="что-машина-копирует-а-что-нет"&gt;Что машина копирует, а что нет&lt;/h3&gt;
-&lt;p&gt;Алгоритм воспроизводит &lt;strong&gt;результат&lt;/strong&gt;: пятна, цвет, композицию. А художник работает с &lt;strong&gt;процессом&lt;/strong&gt;: как он стоял, как дышал, как давила кисть, в какую долю секунды рука дрогнула. Мазок — это запись движения: в нём зашиты вес руки, усталость, настроение, случай.&lt;/p&gt;</description></item><item><title>Живая линия августа: куда заглянуть в Москве и Коломне</title><link>https://lignevive.art/blog/zhivaya-liniya-avgusta/</link><pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate><guid>https://lignevive.art/blog/zhivaya-liniya-avgusta/</guid><description>&lt;p&gt;&lt;strong&gt;Всё начинается с линии.&lt;/strong&gt; И это не красивая фраза для шапки сайта — это буквально то, что сейчас висит на стенах.&lt;/p&gt;
-&lt;p&gt;В Коломне, в картинной галерее &lt;a href="https://domozerova.ru"&gt;«Дом Озерова»&lt;/a&gt;, идёт выставка &lt;strong&gt;«Живая линия Людмилы Томашевской»&lt;/strong&gt; — линия, которая не контур, а дыхание: не обводит форму, а оставляет ей свободу таять и договариваться со зрителем. Рядом — тёплый &lt;strong&gt;«Мир наивного искусства»&lt;/strong&gt; (до 13 сентября). Наив — это линия без страха: рука пишет, не сверяясь с правилами. И постоянная экспозиция &lt;strong&gt;музея-зала Михаила Абакумова&lt;/strong&gt; — густое, сочное масло, широкий мазок, небо на полхолста.&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;&lt;a href=&#34;https://t.me/LigneViveStudioBot&#34;&gt;Написать менеджеру →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Контакты</title>
+      <link>https://lignevive.art/contacts/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://lignevive.art/contacts/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Ligne Vive&lt;/strong&gt; — творческая мастерская&lt;/p&gt;
+&lt;p&gt;📩 Telegram-канал: &lt;a href=&#34;https://t.me/LigneVive&#34;&gt;@LigneVive&lt;/a&gt;
+🤍 Запись и вопросы: &lt;a href=&#34;https://t.me/LigneViveStudioBot&#34;&gt;@LigneViveStudioBot&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Для записи на пробный МК: напишите «Пробный» боту в Telegram 🤍&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Частые вопросы</title>
+      <link>https://lignevive.art/faq/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://lignevive.art/faq/</guid>
+      <description>Ответы на частые вопросы о занятиях Ligne Vive: возраст, опыт, длительность, материалы, оплата и запись.</description>
+    </item>
+    <item>
+      <title>Отзывы</title>
+      <link>https://lignevive.art/reviews/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://lignevive.art/reviews/</guid>
+      <description>Отзывы о занятиях Ligne Vive. Пилотный сезон — собираем первые реальные истории.</description>
+    </item>
+    <item>
+      <title>Цены</title>
+      <link>https://lignevive.art/prices/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://lignevive.art/prices/</guid>
+      <description>Стоимость мастер-классов, курсов и интенсива Ligne Vive. Абонементы и оплата частями.</description>
+    </item>
+    <item>
+      <title>Тюбик, который выпустил живопись на улицу: чем на самом деле пишут мастера</title>
+      <link>https://lignevive.art/blog/tubik-zhivopis-ulica/</link>
+      <pubDate>Sat, 15 Aug 2026 00:00:00 +0000</pubDate>
+      <guid>https://lignevive.art/blog/tubik-zhivopis-ulica/</guid>
+      <description>&lt;p&gt;Дорогие материалы не пишут картину. Картину пишет понимание — &lt;em&gt;зачем&lt;/em&gt; мастер берёт именно этот инструмент. Стоит объяснить это ученикам, и недорогой набор начинает работать как профессиональный. Вот главные «тайны», которые стоит рассказать.&lt;/p&gt;
+&lt;h2 id=&#34;щетина-против-синтетики-не-хужелучше-а-для-чего&#34;&gt;Щетина против синтетики: не «хуже/лучше», а «для чего»&lt;/h2&gt;
+&lt;p&gt;Главная кисть масляного живописца — &lt;strong&gt;свиная щетина&lt;/strong&gt;. Она упругая, жёсткая, «ставит» пастозный мазок и не боится давления. Синтетика мягче и глаже — для тонкого, ровного, лессировочного письма. Колонок или соболь — для деталей и мелких линий. Урок: сменили фактуру кисти — сменили язык мазка.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Почему человеческий мазок нельзя скопировать: нейросети и след руки</title>
+      <link>https://lignevive.art/blog/chelovecheskij-mazol/</link>
+      <pubDate>Sat, 08 Aug 2026 00:00:00 +0000</pubDate>
+      <guid>https://lignevive.art/blog/chelovecheskij-mazol/</guid>
+      <description>&lt;p&gt;Нейросеть может всё: нарисовать в стиле Моне, сгенерировать «импрессионизм» за секунду. Но есть одна вещь, которую машина не может скопировать в принципе, — &lt;strong&gt;след руки, который зависит от тела.&lt;/strong&gt; И это не философия, а физика.&lt;/p&gt;
+&lt;h3 id=&#34;что-машина-копирует-а-что-нет&#34;&gt;Что машина копирует, а что нет&lt;/h3&gt;
+&lt;p&gt;Алгоритм воспроизводит &lt;strong&gt;результат&lt;/strong&gt;: пятна, цвет, композицию. А художник работает с &lt;strong&gt;процессом&lt;/strong&gt;: как он стоял, как дышал, как давила кисть, в какую долю секунды рука дрогнула. Мазок — это запись движения: в нём зашиты вес руки, усталость, настроение, случай.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Живая линия августа: куда заглянуть в Москве и Коломне</title>
+      <link>https://lignevive.art/blog/zhivaya-liniya-avgusta/</link>
+      <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
+      <guid>https://lignevive.art/blog/zhivaya-liniya-avgusta/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Всё начинается с линии.&lt;/strong&gt; И это не красивая фраза для шапки сайта — это буквально то, что сейчас висит на стенах.&lt;/p&gt;
+&lt;p&gt;В Коломне, в картинной галерее &lt;a href=&#34;https://domozerova.ru&#34;&gt;«Дом Озерова»&lt;/a&gt;, идёт выставка &lt;strong&gt;«Живая линия Людмилы Томашевской»&lt;/strong&gt; — линия, которая не контур, а дыхание: не обводит форму, а оставляет ей свободу таять и договариваться со зрителем. Рядом — тёплый &lt;strong&gt;«Мир наивного искусства»&lt;/strong&gt; (до 13 сентября). Наив — это линия без страха: рука пишет, не сверяясь с правилами. И постоянная экспозиция &lt;strong&gt;музея-зала Михаила Абакумова&lt;/strong&gt; — густое, сочное масло, широкий мазок, небо на полхолста.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

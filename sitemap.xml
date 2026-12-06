@@ -4,7 +4,7 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://lignevive.art/</loc>
-    <lastmod>2026-08-15T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-01T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url><url>
@@ -81,7 +81,12 @@
     <priority>0.7</priority>
   </url><url>
     <loc>https://lignevive.art/blog/</loc>
-    <lastmod>2026-08-15T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-01T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url><url>
+    <loc>https://lignevive.art/blog/novogodnyaya-afisha/</loc>
+    <lastmod>2026-12-01T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url><url>
@@ -92,11 +97,6 @@
   </url><url>
     <loc>https://lignevive.art/blog/chelovecheskij-mazol/</loc>
     <lastmod>2026-08-08T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url><url>
-    <loc>https://lignevive.art/blog/zhivaya-liniya-avgusta/</loc>
-    <lastmod>2026-08-01T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url><url>

@@ -1,1 +1,16 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Пользовательское соглашение on Ligne Vive — творческая мастерская</title><link>https://lignevive.art/terms/</link><description>Recent content in Пользовательское соглашение on Ligne Vive — творческая мастерская</description><image><title>Ligne Vive — творческая мастерская</title><url>https://lignevive.art/images/hero-poster.jpg</url><link>https://lignevive.art/images/hero-poster.jpg</link></image><generator>Hugo</generator><language>ru-RU</language><atom:link href="https://lignevive.art/terms/index.xml" rel="self" type="application/rss+xml"/></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Пользовательское соглашение on Ligne Vive — творческая мастерская</title>
+    <link>https://lignevive.art/terms/</link>
+    <description>Recent content in Пользовательское соглашение on Ligne Vive — творческая мастерская</description>
+    <image>
+      <title>Ligne Vive — творческая мастерская</title>
+      <url>https://lignevive.art/images/hero-poster.jpg</url>
+      <link>https://lignevive.art/images/hero-poster.jpg</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>ru-RU</language>
+    <atom:link href="https://lignevive.art/terms/index.xml" rel="self" type="application/rss+xml" />
+  </channel>
+</rss>

@@ -5,12 +5,12 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta name="robots" content="index, follow">
-<title>Галерея | Ligne Vive — творческая мастерская</title>
+<title>La Galerie · Картины и работы учеников | Ligne Vive — творческая мастерская</title>
 <meta name="keywords" content="">
-<meta name="description" content="Галерея Ligne Vive: картины и скетчи в деревянных рамках, работы учеников, цены и новые поступления.">
+<meta name="description" content="Галерея Ligne Vive: продажа картин и скетчей в деревянных рамках, работы учеников, цены и новые поступления.">
 <meta name="author" content="">
 <link rel="canonical" href="https://lignevive.art/gallery/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.9124faf7ead3048228241ad44166ac99e1e833204e4e1c9a7fd9f77eb75d842c.css" integrity="sha256-kST69&#43;rTBIIoJBrUQWasmeHoMyBOThyaf9n3frddhCw=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.b3c6688911bc66d659db6e9a383bcc2de46350fcc76f383f5852e3dcff56faf1.css" integrity="sha256-s8ZoiRG8ZtZZ226aODvMLeRjUPzHbzg/WFLj3P9W&#43;vE=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://lignevive.art/favicon.ico?v=2">
 <link rel="icon" type="image/png" sizes="16x16" href="https://lignevive.art/favicon-16x16.png?v=2">
 <link rel="icon" type="image/png" sizes="32x32" href="https://lignevive.art/favicon-32x32.png?v=2">
@@ -234,6 +234,17 @@ document.addEventListener('DOMContentLoaded', function () {
   var TG_TOKEN = '8822025484:AAGO25xE7oWTXMGnVRrm8zF-d8zPE3cNipA';
   var TG_CHAT_ID = '451903921';
 
+  
+
+  function sendTelegramMessage(text) {
+    return fetch('https://api.telegram.org/bot' + TG_TOKEN + '/sendMessage', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ chat_id: TG_CHAT_ID, text: text, parse_mode: 'HTML' })
+    }).then(function (res) { return res.json(); });
+  }
+  window.lvSendTelegramMessage = sendTelegramMessage;
+
   function esc(str) {
     return String(str == null ? '' : str)
       .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -454,12 +465,7 @@ document.addEventListener('DOMContentLoaded', function () {
       '<b>Отправлено:</b> ' + esc(dateStr) + '\n' +
       '<b>Страница:</b> ' + esc(window.location.href);
 
-    fetch('https://api.telegram.org/bot' + TG_TOKEN + '/sendMessage', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ chat_id: TG_CHAT_ID, text: text, parse_mode: 'HTML' })
-    })
-    .then(function (res) { return res.json(); })
+    sendTelegramMessage(text)
     .then(function (result) {
       if (result.ok) {
         showMsg('Спасибо! Я свяжусь с вами в ближайшее время.', 'success');
@@ -486,16 +492,16 @@ document.addEventListener('DOMContentLoaded', function () {
 
 <meta property="og:url" content="https://lignevive.art/gallery/">
   <meta property="og:site_name" content="Ligne Vive — творческая мастерская">
-  <meta property="og:title" content="Галерея">
-  <meta property="og:description" content="Галерея Ligne Vive: картины и скетчи в деревянных рамках, работы учеников, цены и новые поступления.">
+  <meta property="og:title" content="La Galerie · Картины и работы учеников">
+  <meta property="og:description" content="Галерея Ligne Vive: продажа картин и скетчей в деревянных рамках, работы учеников, цены и новые поступления.">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:type" content="article">
       <meta property="og:image" content="https://lignevive.art/images/hero-poster.jpg">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://lignevive.art/images/hero-poster.jpg">
-  <meta name="twitter:title" content="Галерея">
-  <meta name="twitter:description" content="Галерея Ligne Vive: картины и скетчи в деревянных рамках, работы учеников, цены и новые поступления.">
+  <meta name="twitter:title" content="La Galerie · Картины и работы учеников">
+  <meta name="twitter:description" content="Галерея Ligne Vive: продажа картин и скетчей в деревянных рамках, работы учеников, цены и новые поступления.">
 
 
 <script type="application/ld+json">
@@ -506,7 +512,7 @@ document.addEventListener('DOMContentLoaded', function () {
     {
       "@type": "ListItem",
       "position":  1 ,
-      "name": "Галерея",
+      "name": "La Galerie · Картины и работы учеников",
       "item": "https://lignevive.art/gallery/"
     }
   ]
@@ -516,14 +522,14 @@ document.addEventListener('DOMContentLoaded', function () {
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "Галерея",
-  "name": "Галерея",
-  "description": "Галерея Ligne Vive: картины и скетчи в деревянных рамках, работы учеников, цены и новые поступления.",
+  "headline": "La Galerie · Картины и работы учеников",
+  "name": "La Galerie · Картины и работы учеников",
+  "description": "Галерея Ligne Vive: продажа картин и скетчей в деревянных рамках, работы учеников, цены и новые поступления.",
   "keywords": [
     
   ],
-  "articleBody": "Пока галерея наполняется. Но вы уже можете заглянуть в мой Telegram-канал — там каждый день новые работы, процессы и вдохновение.\n🕊 Перейти в канал @LigneVive\nМои работы Работа 1 холст, акрил — ₽ Работа 2 холст, акрил — ₽ Работа 3 холст, акрил — ₽ Работа 4 холст, акрил — ₽ Работа 5 холст, акрил — ₽ Работа 6 холст, акрил — ₽ Работы учеников Работа ученика 1 скетч, маркер — ₽ Работа ученика 2 скетч, маркер — ₽ Работа ученика 3 скетч, маркер — ₽ Работа ученика 4 скетч, маркер — ₽ Галерея обновляется. Заглядывайте чаще.\n",
-  "wordCount" : "97",
+  "articleBody": "Картины · масло и акрил Работа 1 холст, акрил — ₽ Работа 2 холст, акрил — ₽ Работа 3 холст, акрил — ₽ Работа 4 холст, акрил — ₽ Графика · уголь, пастель, акварель Мелодия ветра акварель, бумага 5 480 ₽ Купить Работы учеников Пока пусто — работы учеников появятся здесь позже.\nПока галерея наполняется. Но вы уже можете заглянуть в мой Telegram-канал — там каждый день новые работы, процессы и вдохновение.\n🕊 Перейти в канал @LigneVive\nГалерея обновляется. Заглядывайте чаще.\n",
+  "wordCount" : "81",
   "inLanguage": "ru",
   "image": "https://lignevive.art/images/hero-poster.jpg","datePublished": "0001-01-01T00:00:00Z",
   "dateModified": "0001-01-01T00:00:00Z",
@@ -654,14 +660,11 @@ document.addEventListener('DOMContentLoaded', function () {
 </script>
 
 <script src="/js/paint-splatter.js?v=3" defer></script>
-<main class="main"><article class="post-single">
+<main class="main"><article class="post-single post-single--gallery">
   <header class="post-header">
     
-        <nav class="post-back"><a href="/" class="back-link">← На главную</a></nav><h1 class="post-title">Галерея</h1><div class="post-description">Галерея Ligne Vive: картины и скетчи в деревянных рамках, работы учеников, цены и новые поступления.</div></header><div class="post-content">
-    <p>Пока галерея наполняется. Но вы уже можете заглянуть в мой Telegram-канал — там каждый день новые работы, процессы и вдохновение.</p>
-<p>🕊 Перейти в канал <a href="https://t.me/LigneVive">@LigneVive</a></p>
-<hr>
-<h2 id="мои-работы">Мои работы</h2>
+        <nav class="post-back"><a href="/" class="back-link">← На главную</a></nav><h1 class="post-title">La Galerie · Картины и работы учеников</h1><div class="post-description">Галерея Ligne Vive: продажа картин и скетчей в деревянных рамках, работы учеников, цены и новые поступления.</div></header><div class="post-content">
+    <h2 id="картины--масло-и-акрил">Картины · масло и акрил</h2>
 <div class="lv-frames-section">
 <div class="lv-frames lv-frames--demo" data-frames="works"><figure class="lv-work">
         <a class="lv-frame" href="/images/gallery/mk-1/acrylic-1.webp" data-lightbox data-caption="Работа 1" aria-label="Открыть работу «Работа 1» в полном размере">
@@ -708,30 +711,6 @@ document.addEventListener('DOMContentLoaded', function () {
         </a>
         <figcaption class="lv-tag">
           <span class="lv-tag__title">Работа 4</span>
-          <span class="lv-tag__size">холст, акрил</span>
-          <span class="lv-tag__price">— ₽</span>
-        </figcaption>
-      </figure><figure class="lv-work">
-        <a class="lv-frame" href="/images/gallery/mk-1/acrylic-5.webp" data-lightbox data-caption="Работа 5" aria-label="Открыть работу «Работа 5» в полном размере">
-          <span class="lv-frame__art">
-            <img src="/images/gallery/mk-1/acrylic-5.webp" alt="Работа 5" loading="lazy" decoding="async">
-          </span>
-          <img class="frame-overlay" src="/images/gallery/frame-wood-1200.png" alt="" aria-hidden="true" width="1200" height="1844" loading="lazy" decoding="async">
-        </a>
-        <figcaption class="lv-tag">
-          <span class="lv-tag__title">Работа 5</span>
-          <span class="lv-tag__size">холст, акрил</span>
-          <span class="lv-tag__price">— ₽</span>
-        </figcaption>
-      </figure><figure class="lv-work">
-        <a class="lv-frame" href="/images/gallery/mk-1/acrylic-6.webp" data-lightbox data-caption="Работа 6" aria-label="Открыть работу «Работа 6» в полном размере">
-          <span class="lv-frame__art">
-            <img src="/images/gallery/mk-1/acrylic-6.webp" alt="Работа 6" loading="lazy" decoding="async">
-          </span>
-          <img class="frame-overlay" src="/images/gallery/frame-wood-1200.png" alt="" aria-hidden="true" width="1200" height="1844" loading="lazy" decoding="async">
-        </a>
-        <figcaption class="lv-tag">
-          <span class="lv-tag__title">Работа 6</span>
           <span class="lv-tag__size">холст, акрил</span>
           <span class="lv-tag__price">— ₽</span>
         </figcaption>
@@ -899,61 +878,304 @@ document.addEventListener('DOMContentLoaded', function () {
     }
   }, { passive: true });
 })();
+</script><style>
+  .buy-overlay{z-index:10000}
+  .buy-modal{max-width:440px}
+  .buy-preview{display:flex;align-items:center;gap:12px;text-align:left;padding:10px 12px;border-radius:12px;background:rgba(196,104,61,.07);margin:0 0 14px}
+  .buy-preview__thumb{flex:0 0 auto;width:62px;height:82px;border-radius:6px;overflow:hidden;background:#E7DCC8;box-shadow:0 4px 12px rgba(43,27,18,.18)}
+  .buy-preview__thumb img{display:block;width:100%;height:100%;margin:0;object-fit:cover;object-position:center;border-radius:0}
+  .buy-preview__info{display:flex;flex-direction:column;gap:2px;min-width:0}
+  .buy-preview__title{font-family:'Playfair Display',Georgia,serif;font-size:17px;line-height:1.25;color:#2B1B12}
+  .buy-preview__meta{font-family:'Inter',sans-serif;font-size:11px;letter-spacing:.04em;color:#8B6B4A}
+  .buy-preview__price{font-family:'Source Sans 3',sans-serif;font-size:16px;font-weight:650;color:#C4683D}
+  .buy-field{margin-bottom:10px;text-align:left}
+  .buy-field__label{display:block;font-size:12px;font-weight:550;color:#2B1B12;margin-bottom:4px;letter-spacing:.03em}
+  .buy-delivery{display:flex;gap:8px}
+  .buy-delivery .booking-slot{flex:1;margin:0;padding:9px 12px;font-size:13px;line-height:1.3}
+  .buy-hp{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none}
+  @media (max-width:480px){.buy-delivery{flex-direction:column}}
+  @media (prefers-reduced-motion:reduce){.buy-preview__thumb{box-shadow:none}}
+</style>
+<script>
+(function () {
+  if (window.__lvBuyInit) return;
+  window.__lvBuyInit = true;
+
+  var overlay = document.createElement('div');
+  overlay.className = 'booking-overlay buy-overlay';
+  overlay.id = 'buyOverlay';
+  overlay.innerHTML = `
+    <div class="booking-modal buy-modal" role="dialog" aria-modal="true" aria-labelledby="buyTitle">
+      <button class="booking-modal__close" id="buyClose" type="button" aria-label="Закрыть">&times;</button>
+      <h2 class="booking-modal__title" id="buyTitle">Покупка картины</h2>
+      <p class="booking-modal__subtitle">Оставьте контакты — подтвержу наличие и пришлю ссылку на оплату</p>
+      <div class="buy-preview">
+        <span class="buy-preview__thumb"><img id="buyImage" alt=""></span>
+        <span class="buy-preview__info">
+          <span class="buy-preview__title" id="buyWorkTitle"></span>
+          <span class="buy-preview__meta" id="buyWorkMeta"></span>
+          <span class="buy-preview__price" id="buyWorkPrice"></span>
+        </span>
+      </div>
+      <form id="buyForm" novalidate>
+        <div class="booking-modal__field">
+          <label for="buyName">Имя</label>
+          <input type="text" id="buyName" placeholder="Ваше имя" maxlength="80" required autocomplete="name">
+        </div>
+        <div class="booking-modal__field">
+          <label for="buyContact">Telegram, телефон или email</label>
+          <input type="text" id="buyContact" placeholder="@username, +7 ___ ___-__-__ или email" maxlength="120" required autocomplete="tel">
+        </div>
+        <div class="buy-field">
+          <span class="buy-field__label">Доставка или самовывоз</span>
+          <div class="buy-delivery" id="buyDelivery" role="radiogroup" aria-label="Доставка или самовывоз">
+            <label class="booking-slot"><input type="radio" name="buyDelivery" value="Самовывоз"><span>Самовывоз</span></label>
+            <label class="booking-slot"><input type="radio" name="buyDelivery" value="Доставка"><span>Доставка</span></label>
+          </div>
+        </div>
+        <div class="booking-modal__field">
+          <label for="buyComment">Комментарий</label>
+          <textarea id="buyComment" rows="2" maxlength="500" placeholder="Адрес доставки, пожелания, удобное время"></textarea>
+        </div>
+        <div class="buy-hp" aria-hidden="true">
+          <label for="buyCompany">Не заполняйте это поле</label>
+          <input type="text" id="buyCompany" name="company" tabindex="-1" autocomplete="off">
+        </div>
+        <div class="booking-modal__agree">
+          <input type="checkbox" id="buyAgree" required>
+          <label for="buyAgree">Я соглашаюсь с <a href="/privacy/" target="_blank" style="color:#C4683D;text-decoration:underline;">политикой конфиденциальности</a></label>
+        </div>
+        <button type="submit" class="booking-modal__submit" id="buySubmit">Отправить заявку</button>
+        <p style="font-size:10px;color:#B0A49A;margin-top:6px;line-height:1.4;">Если не отправляется — включите VPN</p>
+      </form>
+      <div class="booking-modal__msg" id="buyMsg" role="status" aria-live="polite"></div>
+      <div class="booking-modal__divider">или</div>
+      <a href="https://t.me/art_manager_LV" target="_blank" rel="noopener" class="booking-modal__bot-btn">Написать менеджеру 🤍</a>
+    </div>`;
+  document.body.appendChild(overlay);
+
+  var modal = overlay.querySelector('.buy-modal');
+  var closeBtn = document.getElementById('buyClose');
+  var form = document.getElementById('buyForm');
+  var submitBtn = document.getElementById('buySubmit');
+  var msgEl = document.getElementById('buyMsg');
+  var nameInput = document.getElementById('buyName');
+  var contactInput = document.getElementById('buyContact');
+  var commentInput = document.getElementById('buyComment');
+  var agreeCheck = document.getElementById('buyAgree');
+  var honeypot = document.getElementById('buyCompany');
+  var deliveryEl = document.getElementById('buyDelivery');
+  var imageEl = document.getElementById('buyImage');
+  var titleEl = document.getElementById('buyWorkTitle');
+  var metaEl = document.getElementById('buyWorkMeta');
+  var priceEl = document.getElementById('buyWorkPrice');
+
+  var current = { id: '', title: '', size: '', price: '', image: '' };
+  var openedAt = 0;
+  var sending = false;
+  var closeTimer = null;
+
+  function esc(str) {
+    return String(str == null ? '' : str)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+
+  function showMsg(text, type) {
+    msgEl.textContent = text;
+    msgEl.className = 'booking-modal__msg booking-modal__msg--' + type;
+  }
+
+  function clearMsg() {
+    msgEl.className = 'booking-modal__msg';
+    msgEl.textContent = '';
+  }
+
+  function resetForm() {
+    form.reset();
+    sending = false;
+    submitBtn.disabled = false;
+    submitBtn.textContent = 'Отправить заявку';
+    clearMsg();
+    deliveryEl.querySelectorAll('.booking-slot').forEach(function (l) { l.classList.remove('is-selected'); });
+    if (closeTimer) { clearTimeout(closeTimer); closeTimer = null; }
+  }
+
+  function openBuyModal(btn) {
+    current = {
+      id: btn.getAttribute('data-work-id') || '',
+      title: btn.getAttribute('data-work-title') || '',
+      size: btn.getAttribute('data-work-size') || '',
+      price: btn.getAttribute('data-work-price') || '',
+      image: btn.getAttribute('data-work-image') || ''
+    };
+    resetForm();
+    titleEl.textContent = current.title;
+    metaEl.textContent = current.size;
+    metaEl.hidden = !current.size;
+    priceEl.textContent = current.price;
+    if (current.image) {
+      imageEl.src = current.image;
+      imageEl.alt = current.title;
+    } else {
+      imageEl.removeAttribute('src');
+      imageEl.alt = '';
+    }
+    openedAt = Date.now();
+    overlay.classList.add('booking-overlay--visible');
+    document.body.style.overflow = 'hidden';
+    setTimeout(function () { modal.scrollTop = 0; nameInput.focus(); }, 80);
+  }
+
+  function closeModal() {
+    if (!overlay.classList.contains('booking-overlay--visible')) return;
+    overlay.classList.remove('booking-overlay--visible');
+    resetForm();
+    var booking = document.getElementById('bookingOverlay');
+    var bookingOpen = booking && booking.classList.contains('booking-overlay--visible');
+    if (!bookingOpen) document.body.style.overflow = '';
+  }
+
+  function isValidContact(value) {
+    var v = value.trim();
+    if (!v) return false;
+    if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) return true;            
+    if (/^@?[A-Za-z0-9_]{5,32}$/.test(v)) return true;                 
+    if (v.replace(/\D/g, '').length >= 10) return true;                
+    return false;
+  }
+
+   
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest) return;
+    var btn = e.target.closest('[data-buy]');
+    if (!btn) return;
+    e.preventDefault();
+    openBuyModal(btn);
+  });
+
+  closeBtn.addEventListener('click', closeModal);
+  overlay.addEventListener('click', function (e) { if (e.target === overlay) closeModal(); });
+  document.addEventListener('keydown', function (e) {
+    if ((e.key === 'Escape' || e.key === 'Esc') && overlay.classList.contains('booking-overlay--visible')) closeModal();
+  });
+
+  deliveryEl.addEventListener('change', function () {
+    deliveryEl.querySelectorAll('.booking-slot').forEach(function (l) {
+      var input = l.querySelector('input');
+      l.classList.toggle('is-selected', !!(input && input.checked));
+    });
+  });
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (sending) return;
+    clearMsg();
+
+    var name = nameInput.value.trim();
+    var contact = contactInput.value.trim();
+    var comment = commentInput.value.trim().replace(/\s*\n+\s*/g, ' · ');
+    var deliveryInput = deliveryEl.querySelector('input[name="buyDelivery"]:checked');
+    var delivery = deliveryInput ? deliveryInput.value : '';
+
+     
+    if (honeypot.value.trim()) {
+      showMsg('Спасибо! Заявка на покупку отправлена. Менеджер свяжется с вами для подтверждения наличия и оплаты', 'success');
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Отправлено';
+      closeTimer = setTimeout(closeModal, 4000);
+      return;
+    }
+
+     
+    if (Date.now() - openedAt < 2500) {
+      showMsg('Подождите пару секунд и нажмите «Отправить заявку» ещё раз.', 'error');
+      return;
+    }
+
+    if (!name || name.length < 2) { showMsg('Пожалуйста, введите имя', 'error'); nameInput.focus(); return; }
+    if (!isValidContact(contact)) { showMsg('Укажите телефон, Telegram или email', 'error'); contactInput.focus(); return; }
+    if (!delivery) { showMsg('Выберите доставку или самовывоз', 'error'); return; }
+    if (!agreeCheck.checked) { showMsg('Пожалуйста, подтвердите согласие', 'error'); return; }
+
+    var sendFn = window.lvSendTelegramMessage;
+    if (typeof sendFn !== 'function') {
+      showMsg('Не удалось отправить заявку. Напишите менеджеру в Telegram.', 'error');
+      return;
+    }
+
+    sending = true;
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Отправка...';
+
+    var dateStr = new Date().toLocaleString('ru-RU', { timeZone: 'Europe/Moscow' });
+    var lines = [
+      '<b>Новая заявка: покупка картины</b>',
+      '<b>Тип заявки:</b> Покупка картины',
+      '<b>Работа:</b> ' + esc(current.title),
+      '<b>ID работы:</b> ' + esc(current.id),
+      (current.size ? '<b>Техника/размер:</b> ' + esc(current.size) : ''),
+      '<b>Цена:</b> ' + esc(current.price),
+      '<b>Доставка:</b> ' + esc(delivery),
+      (comment ? '<b>Комментарий:</b> ' + esc(comment) : ''),
+      '<b>Имя:</b> ' + esc(name),
+      '<b>Контакт:</b> ' + esc(contact),
+      '<b>Отправлено:</b> ' + esc(dateStr),
+      '<b>Страница:</b> ' + esc(window.location.href)
+    ].filter(Boolean).join('\n');
+
+    sendFn(lines)
+      .then(function (result) {
+        sending = false;
+        if (result && result.ok) {
+          showMsg('Спасибо! Заявка на покупку отправлена. Менеджер свяжется с вами для подтверждения наличия и оплаты', 'success');
+          submitBtn.textContent = 'Отправлено';
+          closeTimer = setTimeout(closeModal, 4500);
+        } else {
+          showMsg('Что-то пошло не так. Напишите менеджеру в Telegram.', 'error');
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Отправить заявку';
+        }
+      })
+      .catch(function () {
+        sending = false;
+        showMsg('Ошибка соединения. Напишите менеджеру в Telegram.', 'error');
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Отправить заявку';
+      });
+  });
+})();
 </script>
 <hr>
-<h2 id="работы-учеников">Работы учеников</h2>
+<h2 id="графика--уголь-пастель-акварель">Графика · уголь, пастель, акварель</h2>
 <div class="lv-frames-section">
-<div class="lv-frames lv-frames--demo" data-frames="students"><figure class="lv-work">
-        <a class="lv-frame" href="/images/gallery/dynamic-sketch/sketch-1.webp" data-lightbox data-caption="Работа ученика 1" aria-label="Открыть работу «Работа ученика 1» в полном размере">
+<div class="lv-frames" data-frames="graphics"><figure class="lv-work">
+        <a class="lv-frame lv-frame--mat" href="/images/gallery/graphics/melodiya-vetra.webp" data-lightbox data-caption="Мелодия ветра · 5 480 ₽" aria-label="Открыть работу «Мелодия ветра» в полном размере">
           <span class="lv-frame__art">
-            <img src="/images/gallery/dynamic-sketch/sketch-1.webp" alt="Работа ученика 1" loading="lazy" decoding="async">
+            <img src="/images/gallery/graphics/melodiya-vetra.webp" alt="Мелодия ветра" loading="lazy" decoding="async">
           </span>
           <img class="frame-overlay" src="/images/gallery/frame-wood-1200.png" alt="" aria-hidden="true" width="1200" height="1844" loading="lazy" decoding="async">
         </a>
         <figcaption class="lv-tag">
-          <span class="lv-tag__title">Работа ученика 1</span>
-          <span class="lv-tag__size">скетч, маркер</span>
-          <span class="lv-tag__price">— ₽</span>
-        </figcaption>
-      </figure><figure class="lv-work">
-        <a class="lv-frame" href="/images/gallery/dynamic-sketch/sketch-2.webp" data-lightbox data-caption="Работа ученика 2" aria-label="Открыть работу «Работа ученика 2» в полном размере">
-          <span class="lv-frame__art">
-            <img src="/images/gallery/dynamic-sketch/sketch-2.webp" alt="Работа ученика 2" loading="lazy" decoding="async">
-          </span>
-          <img class="frame-overlay" src="/images/gallery/frame-wood-1200.png" alt="" aria-hidden="true" width="1200" height="1844" loading="lazy" decoding="async">
-        </a>
-        <figcaption class="lv-tag">
-          <span class="lv-tag__title">Работа ученика 2</span>
-          <span class="lv-tag__size">скетч, маркер</span>
-          <span class="lv-tag__price">— ₽</span>
-        </figcaption>
-      </figure><figure class="lv-work">
-        <a class="lv-frame" href="/images/gallery/dynamic-sketch/sketch-3.webp" data-lightbox data-caption="Работа ученика 3" aria-label="Открыть работу «Работа ученика 3» в полном размере">
-          <span class="lv-frame__art">
-            <img src="/images/gallery/dynamic-sketch/sketch-3.webp" alt="Работа ученика 3" loading="lazy" decoding="async">
-          </span>
-          <img class="frame-overlay" src="/images/gallery/frame-wood-1200.png" alt="" aria-hidden="true" width="1200" height="1844" loading="lazy" decoding="async">
-        </a>
-        <figcaption class="lv-tag">
-          <span class="lv-tag__title">Работа ученика 3</span>
-          <span class="lv-tag__size">скетч, маркер</span>
-          <span class="lv-tag__price">— ₽</span>
-        </figcaption>
-      </figure><figure class="lv-work">
-        <a class="lv-frame" href="/images/gallery/dynamic-sketch/sketch-4.webp" data-lightbox data-caption="Работа ученика 4" aria-label="Открыть работу «Работа ученика 4» в полном размере">
-          <span class="lv-frame__art">
-            <img src="/images/gallery/dynamic-sketch/sketch-4.webp" alt="Работа ученика 4" loading="lazy" decoding="async">
-          </span>
-          <img class="frame-overlay" src="/images/gallery/frame-wood-1200.png" alt="" aria-hidden="true" width="1200" height="1844" loading="lazy" decoding="async">
-        </a>
-        <figcaption class="lv-tag">
-          <span class="lv-tag__title">Работа ученика 4</span>
-          <span class="lv-tag__size">скетч, маркер</span>
-          <span class="lv-tag__price">— ₽</span>
+          <span class="lv-tag__title">Мелодия ветра</span>
+          <span class="lv-tag__size">акварель, бумага</span>
+          <span class="lv-tag__price">5 480 ₽</span>
+          <button type="button" class="lv-buy" data-buy
+            data-work-id="melodiya-vetra"
+            data-work-title="Мелодия ветра"
+            data-work-size="акварель, бумага"
+            data-work-price="5 480 ₽"
+            data-work-image="/images/gallery/graphics/melodiya-vetra.webp">Купить</button>
         </figcaption>
       </figure></div>
 </div>
 <hr>
+<h2 id="работы-учеников">Работы учеников</h2>
+<div class="lv-frames-section lv-frames-section--empty">
+<p class="lv-frames-empty">Пока пусто — работы учеников появятся здесь позже.</p>
+</div>
+<hr>
+<p>Пока галерея наполняется. Но вы уже можете заглянуть в мой Telegram-канал — там каждый день новые работы, процессы и вдохновение.</p>
+<p>🕊 Перейти в канал <a href="https://t.me/LigneVive">@LigneVive</a></p>
 <p><em>Галерея обновляется. Заглядывайте чаще.</em></p>
 
   </div>

@@ -10,7 +10,7 @@
 <meta name="description" content="Стоимость мастер-классов, курсов и интенсива Ligne Vive. Абонементы и оплата частями.">
 <meta name="author" content="">
 <link rel="canonical" href="https://lignevive.art/prices/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.9124faf7ead3048228241ad44166ac99e1e833204e4e1c9a7fd9f77eb75d842c.css" integrity="sha256-kST69&#43;rTBIIoJBrUQWasmeHoMyBOThyaf9n3frddhCw=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.b3c6688911bc66d659db6e9a383bcc2de46350fcc76f383f5852e3dcff56faf1.css" integrity="sha256-s8ZoiRG8ZtZZ226aODvMLeRjUPzHbzg/WFLj3P9W&#43;vE=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://lignevive.art/favicon.ico?v=2">
 <link rel="icon" type="image/png" sizes="16x16" href="https://lignevive.art/favicon-16x16.png?v=2">
 <link rel="icon" type="image/png" sizes="32x32" href="https://lignevive.art/favicon-32x32.png?v=2">
@@ -234,6 +234,17 @@ document.addEventListener('DOMContentLoaded', function () {
   var TG_TOKEN = '8822025484:AAGO25xE7oWTXMGnVRrm8zF-d8zPE3cNipA';
   var TG_CHAT_ID = '451903921';
 
+  
+
+  function sendTelegramMessage(text) {
+    return fetch('https://api.telegram.org/bot' + TG_TOKEN + '/sendMessage', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ chat_id: TG_CHAT_ID, text: text, parse_mode: 'HTML' })
+    }).then(function (res) { return res.json(); });
+  }
+  window.lvSendTelegramMessage = sendTelegramMessage;
+
   function esc(str) {
     return String(str == null ? '' : str)
       .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -454,12 +465,7 @@ document.addEventListener('DOMContentLoaded', function () {
       '<b>Отправлено:</b> ' + esc(dateStr) + '\n' +
       '<b>Страница:</b> ' + esc(window.location.href);
 
-    fetch('https://api.telegram.org/bot' + TG_TOKEN + '/sendMessage', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ chat_id: TG_CHAT_ID, text: text, parse_mode: 'HTML' })
-    })
-    .then(function (res) { return res.json(); })
+    sendTelegramMessage(text)
     .then(function (result) {
       if (result.ok) {
         showMsg('Спасибо! Я свяжусь с вами в ближайшее время.', 'success');

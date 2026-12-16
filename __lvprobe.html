@@ -1,0 +1,32 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>probe</title>
+<body>
+<pre id="out">loading</pre>
+<iframe id="f" src="/gallery/" style="width:100vw;height:2000px;border:0"></iframe>
+<script>
+const f = document.getElementById('f');
+f.addEventListener('load', () => {
+  setTimeout(() => {
+    const d = f.contentDocument, w = f.contentWindow;
+    const lines = [];
+    lines.push('innerWidth=' + w.innerWidth + ' docEl=' + d.documentElement.clientWidth);
+    const grid = d.querySelector('.lv-frames');
+    const cs = w.getComputedStyle(grid);
+    lines.push('cols=' + cs.gridTemplateColumns + ' gap=' + cs.gap);
+    const frames = [...d.querySelectorAll('.lv-frame')];
+    frames.slice(0, 6).forEach((fr, i) => {
+      const r = fr.getBoundingClientRect();
+      const art = fr.querySelector('.lv-frame__art');
+      const ar = art.getBoundingClientRect();
+      const img = art.querySelector('img');
+      const ir = img.getBoundingClientRect();
+      const ics = w.getComputedStyle(img);
+      const acs = w.getComputedStyle(art);
+      lines.push(`#${i} frame x=${r.x.toFixed(1)} y=${r.y.toFixed(1)} w=${r.width.toFixed(1)} h=${r.height.toFixed(1)} | art x=${ar.x.toFixed(1)} y=${ar.y.toFixed(1)} w=${ar.width.toFixed(1)} h=${ar.height.toFixed(1)} bg=${acs.backgroundColor} | img x=${ir.x.toFixed(1)} y=${ir.y.toFixed(1)} w=${ir.width.toFixed(1)} h=${ir.height.toFixed(1)} fit=${ics.objectFit} pos=${ics.objectPosition} maxH=${ics.maxHeight} maxW=${ics.maxWidth}`);
+    });
+    lines.push('scrollWidth=' + d.documentElement.scrollWidth);
+    document.getElementById('out').textContent = lines.join('\n');
+  }, 1500);
+});
+</script>

@@ -10,7 +10,7 @@
 <meta name="description" content="Три занятия по 2,5 часа: живой набросок, характер и акриловая картина на холсте.">
 <meta name="author" content="">
 <link rel="canonical" href="https://lignevive.art/courses/line-and-color/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.529e4a4f8a900fa898cb7ffcb2da30df0383a3482e138bcd415ab3c91ab58bd9.css" integrity="sha256-Up5KT4qQD6iYy3/8stow3wODo0guE4vNQVqzyRq1i9k=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.9124faf7ead3048228241ad44166ac99e1e833204e4e1c9a7fd9f77eb75d842c.css" integrity="sha256-kST69&#43;rTBIIoJBrUQWasmeHoMyBOThyaf9n3frddhCw=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://lignevive.art/favicon.ico?v=2">
 <link rel="icon" type="image/png" sizes="16x16" href="https://lignevive.art/favicon-16x16.png?v=2">
 <link rel="icon" type="image/png" sizes="32x32" href="https://lignevive.art/favicon-32x32.png?v=2">
@@ -681,172 +681,197 @@ document.addEventListener('DOMContentLoaded', function () {
 Разберём, как устроены люди и животные: базовое строение, эмоциональная мимика, динамика поз. Научишься ловко, технично передавать на листе несколькими линиями жест и форму объекта, видеть и передавать движения.</p>
 <div class="lv-gallery lv-gallery--3"><figure class="lv-gallery__item lv-gallery__item--0">
       <a href="/images/gallery/line-color/color-1.webp" class="lv-gallery__link" data-lightbox>
-        <img src="/images/gallery/line-color/color-1.webp" alt="Линия и цвет — работы студии" loading="lazy">
+        <img src="/images/gallery/line-color/color-1.webp" alt="Линия и цвет — работы студии" loading="lazy" decoding="async">
       </a>
     </figure><figure class="lv-gallery__item lv-gallery__item--1">
       <a href="/images/gallery/line-color/color-2.webp" class="lv-gallery__link" data-lightbox>
-        <img src="/images/gallery/line-color/color-2.webp" alt="Линия и цвет — работы студии" loading="lazy">
+        <img src="/images/gallery/line-color/color-2.webp" alt="Линия и цвет — работы студии" loading="lazy" decoding="async">
       </a>
     </figure><figure class="lv-gallery__item lv-gallery__item--2">
       <a href="/images/gallery/line-color/color-3.webp" class="lv-gallery__link" data-lightbox>
-        <img src="/images/gallery/line-color/color-3.webp" alt="Линия и цвет — работы студии" loading="lazy">
+        <img src="/images/gallery/line-color/color-3.webp" alt="Линия и цвет — работы студии" loading="lazy" decoding="async">
       </a>
-    </figure></div>
-<script>
-(function() {
-  
+    </figure></div><script>
+(function () {
   if (window.__lvLightboxInit) return;
   window.__lvLightboxInit = true;
 
   var overlay = document.createElement('div');
   overlay.className = 'lv-lightbox';
-  overlay.innerHTML = '<button class="lv-lightbox__close" aria-label="Закрыть">&times;</button><img class="lv-lightbox__img" alt="">';
+  overlay.setAttribute('role', 'dialog');
+  overlay.setAttribute('aria-modal', 'true');
+  overlay.setAttribute('aria-label', 'Просмотр изображения');
+  overlay.innerHTML =
+    '<button type="button" class="lv-lightbox__close" aria-label="Закрыть">&times;</button>' +
+    '<button type="button" class="lv-lightbox__nav lv-lightbox__prev" aria-label="Предыдущее изображение">&#8249;</button>' +
+    '<figure class="lv-lightbox__stage">' +
+      '<img class="lv-lightbox__img" alt="">' +
+      '<figcaption class="lv-lightbox__caption" hidden></figcaption>' +
+    '</figure>' +
+    '<button type="button" class="lv-lightbox__nav lv-lightbox__next" aria-label="Следующее изображение">&#8250;</button>' +
+    '<span class="lv-lightbox__counter" aria-hidden="true"></span>';
   document.body.appendChild(overlay);
-  var img = overlay.querySelector('.lv-lightbox__img');
-  var close = overlay.querySelector('.lv-lightbox__close');
 
-  function openLv(src) {
-    img.src = src;
-    overlay.classList.add('lv-lightbox--open');
-    document.body.style.overflow = 'hidden';
+  var img = overlay.querySelector('.lv-lightbox__img');
+  var caption = overlay.querySelector('.lv-lightbox__caption');
+  var counter = overlay.querySelector('.lv-lightbox__counter');
+  var closeBtn = overlay.querySelector('.lv-lightbox__close');
+
+  var items = [];
+  var index = 0;
+  var lastFocus = null;
+  var touchX = null;
+  var touchY = null;
+
+  function isOpen() {
+    return overlay.classList.contains('lv-lightbox--open');
   }
-  function closeLv() {
-    overlay.classList.remove('lv-lightbox--open');
-    document.body.style.overflow = '';
-    img.src = '';
+
+  function srcOf(node) {
+    return node.getAttribute('data-src') || node.getAttribute('href') || '';
+  }
+
+  function captionOf(node) {
+    var cap = node.getAttribute('data-caption');
+    if (cap) return cap;
+    var inner = node.querySelector ? node.querySelector('img') : null;
+    return inner ? (inner.getAttribute('alt') || '') : '';
   }
 
   
-  document.addEventListener('click', function(e) {
-    var link = e.target.closest ? e.target.closest('.lv-gallery__link') : null;
-    if (link) {
-      e.preventDefault();
-      openLv(link.getAttribute('href'));
+
+  function collect(node) {
+    var scope = node.closest ? node.closest('.lv-gallery, .lv-frames') : null;
+    if (!scope) { return [node]; }    
+    var list = scope.querySelectorAll('[data-lightbox]');
+    var arr = [];
+    for (var i = 0; i < list.length; i++) { arr.push(list[i]); }
+    return arr;
+  }
+
+  function preload(i) {
+    var node = items[(i + items.length) % items.length];
+    if (!node) return;
+    var probe = new Image();
+    probe.src = srcOf(node);
+  }
+
+  function render() {
+    var node = items[index];
+    if (!node) return;
+    img.src = srcOf(node);
+    img.alt = captionOf(node);
+    var cap = node.getAttribute('data-caption') || '';
+    caption.textContent = cap;
+    caption.hidden = !cap;
+    counter.textContent = items.length > 1 ? (index + 1) + ' / ' + items.length : '';
+    overlay.classList.toggle('lv-lightbox--single', items.length < 2);
+    if (items.length > 1) {
+      preload(index + 1);
+      preload(index - 1);
+    }
+  }
+
+  function show(i) {
+    if (!items.length) return;
+    index = (i + items.length) % items.length;
+    render();
+  }
+
+  function openLv(node) {
+    items = collect(node);
+    var i = items.indexOf ? items.indexOf(node) : -1;
+    if (i < 0) { items = [node]; i = 0; }
+    index = i;
+    lastFocus = document.activeElement;
+    render();
+    overlay.classList.add('lv-lightbox--open');
+    document.body.style.overflow = 'hidden';
+    closeBtn.focus();
+  }
+
+  function closeLv() {
+    if (!isOpen()) return;
+    overlay.classList.remove('lv-lightbox--open');
+    document.body.style.overflow = '';
+    img.removeAttribute('src');
+    if (lastFocus && lastFocus.focus) { lastFocus.focus(); }
+  }
+
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest) return;
+
+    var trigger = e.target.closest('[data-lightbox]');
+    if (trigger && !trigger.closest('.lv-lightbox')) {
+      if (trigger.tagName === 'A') e.preventDefault();
+      openLv(trigger);
       return;
     }
-    if (e.target === overlay || e.target === close) {
-      closeLv();
+
+    if (!isOpen()) return;
+
+    if (e.target.closest('.lv-lightbox__close')) { closeLv(); return; }
+    if (e.target.closest('.lv-lightbox__prev')) { show(index - 1); return; }
+    if (e.target.closest('.lv-lightbox__next')) { show(index + 1); return; }
+    if (e.target.closest('.lv-lightbox__stage')) return;   
+    closeLv();                       
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (!isOpen()) return;
+    if (e.key === 'Escape' || e.key === 'Esc') { closeLv(); return; }
+    if (e.key === 'ArrowLeft') { show(index - 1); return; }
+    if (e.key === 'ArrowRight') { show(index + 1); return; }
+    if (e.key === 'Tab') {
+       
+      var buttons = overlay.querySelectorAll('button');
+      var list = [];
+      for (var i = 0; i < buttons.length; i++) {
+        if (buttons[i].offsetParent !== null) list.push(buttons[i]);
+      }
+      if (!list.length) return;
+      var first = list[0];
+      var last = list[list.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
     }
   });
-  document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape') closeLv();
-  });
+
+  overlay.addEventListener('touchstart', function (e) {
+    if (e.touches.length !== 1) return;
+    touchX = e.touches[0].clientX;
+    touchY = e.touches[0].clientY;
+  }, { passive: true });
+
+  overlay.addEventListener('touchend', function (e) {
+    if (touchX === null || !e.changedTouches.length) return;
+    var dx = e.changedTouches[0].clientX - touchX;
+    var dy = e.changedTouches[0].clientY - touchY;
+    touchX = null;
+    touchY = null;
+    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+      show(index + (dx < 0 ? 1 : -1));
+    }
+  }, { passive: true });
 })();
 </script>
-
 <p><strong class="lv-lesson">Занятие 2. Твой первый готовый набросок к картине</strong>
 Ты научишься видеть форму и передавать характер, а воздушная перспектива поможет твоим героям по-настоящему ожить на бумаге. В руках — линеры и акварельные маркеры. Ты создашь серию живых скетчей, которыми захочется делиться.</p>
 <div class="lv-gallery lv-gallery--3"><figure class="lv-gallery__item lv-gallery__item--0">
       <a href="/images/gallery/line-color/color-4.webp" class="lv-gallery__link" data-lightbox>
-        <img src="/images/gallery/line-color/color-4.webp" alt="Линия и цвет — работы студии" loading="lazy">
+        <img src="/images/gallery/line-color/color-4.webp" alt="Линия и цвет — работы студии" loading="lazy" decoding="async">
       </a>
     </figure><figure class="lv-gallery__item lv-gallery__item--1">
       <a href="/images/gallery/line-color/color-5.webp" class="lv-gallery__link" data-lightbox>
-        <img src="/images/gallery/line-color/color-5.webp" alt="Линия и цвет — работы студии" loading="lazy">
+        <img src="/images/gallery/line-color/color-5.webp" alt="Линия и цвет — работы студии" loading="lazy" decoding="async">
       </a>
     </figure><figure class="lv-gallery__item lv-gallery__item--2">
       <a href="/images/gallery/line-color/color-6.webp" class="lv-gallery__link" data-lightbox>
-        <img src="/images/gallery/line-color/color-6.webp" alt="Линия и цвет — работы студии" loading="lazy">
+        <img src="/images/gallery/line-color/color-6.webp" alt="Линия и цвет — работы студии" loading="lazy" decoding="async">
       </a>
     </figure></div>
-<script>
-(function() {
-  
-  if (window.__lvLightboxInit) return;
-  window.__lvLightboxInit = true;
-
-  var overlay = document.createElement('div');
-  overlay.className = 'lv-lightbox';
-  overlay.innerHTML = '<button class="lv-lightbox__close" aria-label="Закрыть">&times;</button><img class="lv-lightbox__img" alt="">';
-  document.body.appendChild(overlay);
-  var img = overlay.querySelector('.lv-lightbox__img');
-  var close = overlay.querySelector('.lv-lightbox__close');
-
-  function openLv(src) {
-    img.src = src;
-    overlay.classList.add('lv-lightbox--open');
-    document.body.style.overflow = 'hidden';
-  }
-  function closeLv() {
-    overlay.classList.remove('lv-lightbox--open');
-    document.body.style.overflow = '';
-    img.src = '';
-  }
-
-  
-  document.addEventListener('click', function(e) {
-    var link = e.target.closest ? e.target.closest('.lv-gallery__link') : null;
-    if (link) {
-      e.preventDefault();
-      openLv(link.getAttribute('href'));
-      return;
-    }
-    if (e.target === overlay || e.target === close) {
-      closeLv();
-    }
-  });
-  document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape') closeLv();
-  });
-})();
-</script>
-
 <p><strong class="lv-lesson">Занятие 3. Твоя картина</strong>
 Перенесём самый живой эскиз на холст и напишем акриловую картину. Откроем живописные приёмы, поиграем с цветом, светом и материалами. Ты почувствуешь себя испытателем, кропотливым наблюдателем и живописцем — даже если впервые держишь кисть. И вот что самое классное: вместо случайного персонажа ты можешь изобразить себя или своего любимого питомца. Это будет не просто работа, а личная история.</p>
-<div class="lv-gallery lv-gallery--3"><figure class="lv-gallery__item lv-gallery__item--0">
-      <a href="/images/gallery/line-color/color-7.webp" class="lv-gallery__link" data-lightbox>
-        <img src="/images/gallery/line-color/color-7.webp" alt="Линия и цвет — работы студии" loading="lazy">
-      </a>
-    </figure><figure class="lv-gallery__item lv-gallery__item--1">
-      <a href="/images/gallery/line-color/color-8.webp" class="lv-gallery__link" data-lightbox>
-        <img src="/images/gallery/line-color/color-8.webp" alt="Линия и цвет — работы студии" loading="lazy">
-      </a>
-    </figure><figure class="lv-gallery__item lv-gallery__item--2">
-      <a href="/images/gallery/line-color/color-9.webp" class="lv-gallery__link" data-lightbox>
-        <img src="/images/gallery/line-color/color-9.webp" alt="Линия и цвет — работы студии" loading="lazy">
-      </a>
-    </figure></div>
-<script>
-(function() {
-  
-  if (window.__lvLightboxInit) return;
-  window.__lvLightboxInit = true;
-
-  var overlay = document.createElement('div');
-  overlay.className = 'lv-lightbox';
-  overlay.innerHTML = '<button class="lv-lightbox__close" aria-label="Закрыть">&times;</button><img class="lv-lightbox__img" alt="">';
-  document.body.appendChild(overlay);
-  var img = overlay.querySelector('.lv-lightbox__img');
-  var close = overlay.querySelector('.lv-lightbox__close');
-
-  function openLv(src) {
-    img.src = src;
-    overlay.classList.add('lv-lightbox--open');
-    document.body.style.overflow = 'hidden';
-  }
-  function closeLv() {
-    overlay.classList.remove('lv-lightbox--open');
-    document.body.style.overflow = '';
-    img.src = '';
-  }
-
-  
-  document.addEventListener('click', function(e) {
-    var link = e.target.closest ? e.target.closest('.lv-gallery__link') : null;
-    if (link) {
-      e.preventDefault();
-      openLv(link.getAttribute('href'));
-      return;
-    }
-    if (e.target === overlay || e.target === close) {
-      closeLv();
-    }
-  });
-  document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape') closeLv();
-  });
-})();
-</script>
 
 <hr>
 <h2 id="что-вы-получите">Что вы получите</h2>
